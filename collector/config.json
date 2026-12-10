@@ -1,0 +1,8300 @@
+{
+  "experience_years": 2,
+  "schedule": "every 6 hours and on demand",
+  "min_score": 35,
+  "max_required_years": 3,
+  "stretch_years": 4,
+  "max_posting_age_days": 7,
+  "keep_closed_days": 7,
+  "min_salary_lpa": 0,
+  "title_include": [
+    "software engineer",
+    "software developer",
+    "software development engineer",
+    "sde",
+    "frontend",
+    "front-end",
+    "front end",
+    "full stack",
+    "fullstack",
+    "full-stack",
+    "react",
+    "reactjs",
+    "react.js",
+    "nodejs",
+    "node.js",
+    "javascript",
+    "typescript",
+    "mern",
+    "web developer",
+    "web engineer",
+    "ui engineer",
+    "ui developer",
+    "product engineer",
+    "backend",
+    "back-end",
+    "back end",
+    "member of technical staff",
+    "node developer",
+    "node engineer",
+    "node js",
+    "nestjs",
+    "nest.js",
+    "nextjs",
+    "next.js",
+    "application developer",
+    "application engineer"
+  ],
+  "title_exclude": [
+    "senior",
+    "sr",
+    "staff",
+    "principal",
+    "lead",
+    "manager",
+    "director",
+    "head",
+    "architect",
+    "intern",
+    "internship",
+    "android",
+    "ios",
+    "mobile",
+    "react native",
+    "flutter",
+    "qa",
+    "sdet",
+    "test",
+    "testing",
+    "data",
+    "machine learning",
+    "ml",
+    "devops",
+    "sre",
+    "security",
+    "sales",
+    "solutions",
+    "support",
+    "salesforce",
+    "iii",
+    "iv",
+    "sde 3",
+    "sde-3",
+    "sde3",
+    "sde iii",
+    "firmware",
+    "embedded",
+    "java",
+    ".net",
+    "c#",
+    "golang",
+    "angular",
+    "site reliability",
+    "infrastructure",
+    "mechanical",
+    "electrical",
+    "civil",
+    "hardware",
+    "network engineer",
+    "engineer 3",
+    "infra",
+    "gpu",
+    "ai community",
+    "ai trainer",
+    "ai training",
+    "annotation",
+    "web3",
+    "blockchain",
+    "crypto",
+    "solidity",
+    "smart contract",
+    "defi",
+    "protocol engineer"
+  ],
+  "focus_titles": [
+    "frontend",
+    "front-end",
+    "front end",
+    "full stack",
+    "fullstack",
+    "full-stack",
+    "react",
+    "reactjs",
+    "react.js",
+    "nextjs",
+    "next.js",
+    "mern",
+    "ui engineer",
+    "ui developer",
+    "web developer",
+    "web engineer",
+    "product engineer"
+  ],
+  "focus_points": 12,
+  "exclude_sectors": [
+    "Crypto"
+  ],
+  "skills": [
+    {
+      "name": "React",
+      "match": [
+        "react"
+      ],
+      "points": 20
+    },
+    {
+      "name": "Next.js",
+      "match": [
+        "next.js",
+        "nextjs"
+      ],
+      "points": 12
+    },
+    {
+      "name": "TypeScript",
+      "match": [
+        "typescript"
+      ],
+      "points": 12
+    },
+    {
+      "name": "Node.js",
+      "match": [
+        "node.js",
+        "nodejs",
+        "node"
+      ],
+      "points": 12
+    },
+    {
+      "name": "NestJS",
+      "match": [
+        "nestjs",
+        "nest.js"
+      ],
+      "points": 8
+    },
+    {
+      "name": "JavaScript",
+      "match": [
+        "javascript"
+      ],
+      "points": 5
+    },
+    {
+      "name": "Express",
+      "match": [
+        "express.js",
+        "expressjs"
+      ],
+      "points": 3
+    },
+    {
+      "name": "Redux",
+      "match": [
+        "redux"
+      ],
+      "points": 4
+    },
+    {
+      "name": "React Query",
+      "match": [
+        "react query",
+        "tanstack"
+      ],
+      "points": 3
+    },
+    {
+      "name": "Tailwind",
+      "match": [
+        "tailwind"
+      ],
+      "points": 3
+    },
+    {
+      "name": "PostgreSQL",
+      "match": [
+        "postgres"
+      ],
+      "points": 5
+    },
+    {
+      "name": "MongoDB",
+      "match": [
+        "mongodb",
+        "mongo",
+        "mongoose"
+      ],
+      "points": 3
+    },
+    {
+      "name": "Prisma",
+      "match": [
+        "prisma"
+      ],
+      "points": 3
+    },
+    {
+      "name": "Redis",
+      "match": [
+        "redis"
+      ],
+      "points": 4
+    },
+    {
+      "name": "GraphQL",
+      "match": [
+        "graphql"
+      ],
+      "points": 4
+    },
+    {
+      "name": "REST APIs",
+      "match": [
+        "rest api",
+        "restful"
+      ],
+      "points": 3
+    },
+    {
+      "name": "WebSockets",
+      "match": [
+        "websocket",
+        "socket.io",
+        "server-sent events"
+      ],
+      "points": 4
+    },
+    {
+      "name": "Microservices",
+      "match": [
+        "microservice"
+      ],
+      "points": 2
+    },
+    {
+      "name": "Testing",
+      "match": [
+        "jest",
+        "unit test",
+        "react testing library"
+      ],
+      "points": 3
+    },
+    {
+      "name": "Docker",
+      "match": [
+        "docker"
+      ],
+      "points": 2
+    },
+    {
+      "name": "Azure",
+      "match": [
+        "azure"
+      ],
+      "points": 1
+    },
+    {
+      "name": "AWS",
+      "match": [
+        "aws"
+      ],
+      "points": 1
+    },
+    {
+      "name": "SQL",
+      "match": [
+        "sql"
+      ],
+      "points": 2
+    },
+    {
+      "name": "Fintech",
+      "match": [
+        "fintech"
+      ],
+      "points": 3
+    },
+    {
+      "name": "Payments",
+      "match": [
+        "payment"
+      ],
+      "points": 2
+    }
+  ],
+  "target_employers": [
+    "razorpay",
+    "cred",
+    "groww",
+    "zeta",
+    "stripe",
+    "airwallex",
+    "adyen",
+    "wise",
+    "monzo",
+    "spotify",
+    "canva",
+    "mercari",
+    "vercel",
+    "datadog",
+    "mongodb"
+  ],
+  "countries": [
+    {
+      "key": "in",
+      "name": "India",
+      "flag": "🇮🇳",
+      "group": "Home",
+      "visa": false,
+      "locations": [
+        "india",
+        "bengaluru",
+        "bangalore",
+        "hyderabad",
+        "pune",
+        "chennai",
+        "mumbai",
+        "gurugram",
+        "gurgaon",
+        "noida",
+        "delhi",
+        "new delhi",
+        "kochi",
+        "ahmedabad",
+        "jaipur",
+        "kolkata"
+      ],
+      "exclude": [
+        "open to india"
+      ],
+      "boards": [
+        [
+          "LinkedIn - React developer, India (past week)",
+          "https://www.linkedin.com/jobs/search/?keywords=react%20developer&location=India&f_TPR=r604800&f_E=2%2C3%2C4"
+        ],
+        [
+          "Naukri - React developer (past week)",
+          "https://www.naukri.com/react-developer-jobs?experience=2&jobAge=7"
+        ],
+        [
+          "Cutshort - React, Bangalore",
+          "https://cutshort.io/jobs/reactjs-jobs-in-bangalore-bengaluru"
+        ],
+        [
+          "Wellfound - Full stack, India",
+          "https://wellfound.com/role/l/full-stack-engineer/india"
+        ]
+      ]
+    },
+    {
+      "key": "remote",
+      "name": "Remote (open to India)",
+      "flag": "🌍",
+      "group": "Remote",
+      "visa": false,
+      "locations": [
+        "open to india",
+        "worldwide",
+        "anywhere",
+        "apac",
+        "asia"
+      ],
+      "require": [
+        "remote"
+      ],
+      "boards": [
+        [
+          "Himalayas - React",
+          "https://himalayas.app/jobs?q=react"
+        ],
+        [
+          "Remotive - Software development",
+          "https://remotive.com/remote-jobs/software-dev"
+        ],
+        [
+          "Remote OK - React",
+          "https://remoteok.com/remote-react-jobs"
+        ]
+      ]
+    },
+    {
+      "key": "ae",
+      "name": "UAE",
+      "flag": "🇦🇪",
+      "group": "Middle East",
+      "locations": [
+        "uae",
+        "united arab emirates",
+        "dubai",
+        "abu dhabi",
+        "sharjah"
+      ],
+      "nationality": "Emirati",
+      "citizens_only": [
+        "UAE nationals only",
+        "UAE national only",
+        "Emiratis only"
+      ],
+      "language": {
+        "name": "Arabic"
+      },
+      "boards": [
+        [
+          "LinkedIn - React developer, United Arab Emirates (past week)",
+          "https://www.linkedin.com/jobs/search/?keywords=react%20developer&location=United%20Arab%20Emirates&f_TPR=r604800&f_E=2%2C3%2C4"
+        ],
+        [
+          "Bayt - React developer, UAE",
+          "https://www.bayt.com/en/uae/jobs/react-developer-jobs/"
+        ],
+        [
+          "NaukriGulf - React developer",
+          "https://www.naukrigulf.com/react-developer-jobs"
+        ]
+      ]
+    },
+    {
+      "key": "sa",
+      "name": "Saudi Arabia",
+      "flag": "🇸🇦",
+      "group": "Middle East",
+      "locations": [
+        "saudi",
+        "saudi arabia",
+        "riyadh",
+        "jeddah",
+        "dammam",
+        "khobar",
+        "ksa"
+      ],
+      "nationality": "Saudi",
+      "citizens_only": [
+        "Saudi nationals only",
+        "Saudi national only"
+      ],
+      "language": {
+        "name": "Arabic"
+      },
+      "boards": [
+        [
+          "LinkedIn - React developer, Saudi Arabia (past week)",
+          "https://www.linkedin.com/jobs/search/?keywords=react%20developer&location=Saudi%20Arabia&f_TPR=r604800&f_E=2%2C3%2C4"
+        ],
+        [
+          "Bayt - React developer, Saudi Arabia",
+          "https://www.bayt.com/en/saudi-arabia/jobs/react-developer-jobs/"
+        ]
+      ]
+    },
+    {
+      "key": "qa",
+      "name": "Qatar",
+      "flag": "🇶🇦",
+      "group": "Middle East",
+      "locations": [
+        "qatar",
+        "doha"
+      ],
+      "nationality": "Qatari",
+      "citizens_only": [
+        "Qatari nationals only"
+      ],
+      "language": {
+        "name": "Arabic"
+      },
+      "boards": [
+        [
+          "LinkedIn - React developer, Qatar (past week)",
+          "https://www.linkedin.com/jobs/search/?keywords=react%20developer&location=Qatar&f_TPR=r604800&f_E=2%2C3%2C4"
+        ],
+        [
+          "Bayt - React developer, Qatar",
+          "https://www.bayt.com/en/qatar/jobs/react-developer-jobs/"
+        ]
+      ]
+    },
+    {
+      "key": "nl",
+      "name": "Netherlands",
+      "flag": "🇳🇱",
+      "group": "Europe",
+      "locations": [
+        "netherlands",
+        "amsterdam",
+        "rotterdam",
+        "utrecht",
+        "eindhoven",
+        "the hague",
+        "den haag",
+        "haarlem",
+        "leiden",
+        "delft"
+      ],
+      "language": {
+        "name": "Dutch",
+        "terms": [
+          "nederlands",
+          "dutch speaking"
+        ]
+      },
+      "local_words": [
+        "en",
+        "het",
+        "een",
+        "voor",
+        "met",
+        "wij",
+        "jouw",
+        "naar",
+        "ervaring",
+        "werken",
+        "bij"
+      ],
+      "boards": [
+        [
+          "LinkedIn - React developer, Netherlands (past week)",
+          "https://www.linkedin.com/jobs/search/?keywords=react%20developer&location=Netherlands&f_TPR=r604800&f_E=2%2C3%2C4"
+        ],
+        [
+          "Indeed Netherlands - React developer (past week)",
+          "https://nl.indeed.com/jobs?q=react+developer&fromage=7&sort=date"
+        ]
+      ]
+    },
+    {
+      "key": "de",
+      "name": "Germany",
+      "flag": "🇩🇪",
+      "group": "Europe",
+      "locations": [
+        "germany",
+        "deutschland",
+        "berlin",
+        "munich",
+        "münchen",
+        "hamburg",
+        "frankfurt",
+        "cologne",
+        "köln",
+        "stuttgart",
+        "düsseldorf",
+        "dusseldorf",
+        "leipzig",
+        "dresden",
+        "nuremberg",
+        "nürnberg",
+        "karlsruhe"
+      ],
+      "language": {
+        "name": "German",
+        "terms": [
+          "deutschkenntnisse",
+          "fließend deutsch",
+          "fliessend deutsch",
+          "german c1",
+          "german b2"
+        ]
+      },
+      "local_words": [
+        "und",
+        "mit",
+        "für",
+        "wir",
+        "die",
+        "der",
+        "das",
+        "sie",
+        "ihre",
+        "deine",
+        "erfahrung",
+        "bei",
+        "eine"
+      ],
+      "boards": [
+        [
+          "LinkedIn - React developer, Germany (past week)",
+          "https://www.linkedin.com/jobs/search/?keywords=react%20developer&location=Germany&f_TPR=r604800&f_E=2%2C3%2C4"
+        ],
+        [
+          "StepStone - React developer",
+          "https://www.stepstone.de/jobs/react-developer"
+        ],
+        [
+          "Arbeitnow - jobs with visa sponsorship",
+          "https://www.arbeitnow.com/"
+        ]
+      ]
+    },
+    {
+      "key": "ie",
+      "name": "Ireland",
+      "flag": "🇮🇪",
+      "group": "Europe",
+      "locations": [
+        "ireland",
+        "dublin",
+        "cork",
+        "galway",
+        "limerick"
+      ],
+      "exclude": [
+        "northern ireland"
+      ],
+      "boards": [
+        [
+          "LinkedIn - React developer, Ireland (past week)",
+          "https://www.linkedin.com/jobs/search/?keywords=react%20developer&location=Ireland&f_TPR=r604800&f_E=2%2C3%2C4"
+        ],
+        [
+          "Indeed Ireland - React developer (past week)",
+          "https://ie.indeed.com/jobs?q=react+developer&fromage=7&sort=date"
+        ]
+      ]
+    },
+    {
+      "key": "uk",
+      "name": "United Kingdom",
+      "flag": "🇬🇧",
+      "group": "Europe",
+      "locations": [
+        "united kingdom",
+        "uk",
+        "england",
+        "scotland",
+        "wales",
+        "northern ireland",
+        "london",
+        "manchester",
+        "edinburgh",
+        "cambridge",
+        "bristol",
+        "leeds",
+        "birmingham",
+        "glasgow",
+        "belfast",
+        "oxford",
+        "reading"
+      ],
+      "citizens_only": [
+        "security clearance",
+        "sc clearance",
+        "dv clearance",
+        "sc cleared",
+        "dv cleared"
+      ],
+      "boards": [
+        [
+          "LinkedIn - React developer, United Kingdom (past week)",
+          "https://www.linkedin.com/jobs/search/?keywords=react%20developer&location=United%20Kingdom&f_TPR=r604800&f_E=2%2C3%2C4"
+        ],
+        [
+          "Indeed UK - React developer (past week)",
+          "https://uk.indeed.com/jobs?q=react+developer&fromage=7&sort=date"
+        ]
+      ]
+    },
+    {
+      "key": "se",
+      "name": "Sweden",
+      "flag": "🇸🇪",
+      "group": "Europe",
+      "locations": [
+        "sweden",
+        "stockholm",
+        "gothenburg",
+        "göteborg",
+        "malmö",
+        "malmo",
+        "uppsala",
+        "lund"
+      ],
+      "language": {
+        "name": "Swedish"
+      },
+      "local_words": [
+        "och",
+        "att",
+        "med",
+        "för",
+        "som",
+        "vi",
+        "du",
+        "på",
+        "är",
+        "erfarenhet",
+        "har"
+      ],
+      "boards": [
+        [
+          "LinkedIn - React developer, Sweden (past week)",
+          "https://www.linkedin.com/jobs/search/?keywords=react%20developer&location=Sweden&f_TPR=r604800&f_E=2%2C3%2C4"
+        ],
+        [
+          "Indeed Sweden - React developer (past week)",
+          "https://se.indeed.com/jobs?q=react+developer&fromage=7&sort=date"
+        ]
+      ]
+    },
+    {
+      "key": "dk",
+      "name": "Denmark",
+      "flag": "🇩🇰",
+      "group": "Europe",
+      "locations": [
+        "denmark",
+        "copenhagen",
+        "københavn",
+        "aarhus",
+        "odense"
+      ],
+      "language": {
+        "name": "Danish"
+      },
+      "local_words": [
+        "og",
+        "at",
+        "med",
+        "for",
+        "som",
+        "vi",
+        "du",
+        "på",
+        "er",
+        "erfaring",
+        "har"
+      ],
+      "boards": [
+        [
+          "LinkedIn - React developer, Denmark (past week)",
+          "https://www.linkedin.com/jobs/search/?keywords=react%20developer&location=Denmark&f_TPR=r604800&f_E=2%2C3%2C4"
+        ],
+        [
+          "Jobindex - React",
+          "https://www.jobindex.dk/jobsoegning?q=react"
+        ]
+      ]
+    },
+    {
+      "key": "ch",
+      "name": "Switzerland",
+      "flag": "🇨🇭",
+      "group": "Europe",
+      "locations": [
+        "switzerland",
+        "zurich",
+        "zürich",
+        "geneva",
+        "genève",
+        "basel",
+        "lausanne",
+        "bern",
+        "zug",
+        "lugano"
+      ],
+      "nationality": "Swiss",
+      "language": {
+        "name": "German",
+        "terms": [
+          "deutschkenntnisse",
+          "fließend deutsch",
+          "fluent in french"
+        ]
+      },
+      "boards": [
+        [
+          "LinkedIn - React developer, Switzerland (past week)",
+          "https://www.linkedin.com/jobs/search/?keywords=react%20developer&location=Switzerland&f_TPR=r604800&f_E=2%2C3%2C4"
+        ],
+        [
+          "Indeed Switzerland - React developer (past week)",
+          "https://ch.indeed.com/jobs?q=react+developer&fromage=7&sort=date"
+        ]
+      ]
+    },
+    {
+      "key": "lu",
+      "name": "Luxembourg",
+      "flag": "🇱🇺",
+      "group": "Europe",
+      "locations": [
+        "luxembourg"
+      ],
+      "language": {
+        "name": "French"
+      },
+      "boards": [
+        [
+          "LinkedIn - React developer, Luxembourg (past week)",
+          "https://www.linkedin.com/jobs/search/?keywords=react%20developer&location=Luxembourg&f_TPR=r604800&f_E=2%2C3%2C4"
+        ],
+        [
+          "Indeed Luxembourg - React developer (past week)",
+          "https://lu.indeed.com/jobs?q=react+developer&fromage=7&sort=date"
+        ]
+      ]
+    },
+    {
+      "key": "sg",
+      "name": "Singapore",
+      "flag": "🇸🇬",
+      "group": "Asia-Pacific",
+      "locations": [
+        "singapore"
+      ],
+      "nationality": "Singaporean",
+      "citizens_only": [
+        "Singaporeans only",
+        "only Singaporeans",
+        "Singapore citizens only",
+        "Singapore citizens or PR only",
+        "Singapore citizens and PR only",
+        "Singaporeans or PRs only",
+        "Singaporean or PR only"
+      ],
+      "salary_floor": {
+        "currency": "SGD",
+        "period": "month",
+        "amount": 5600,
+        "label": "Employment Pass minimum"
+      },
+      "boards": [
+        [
+          "LinkedIn - React developer, Singapore (past week)",
+          "https://www.linkedin.com/jobs/search/?keywords=react%20developer&location=Singapore&f_TPR=r604800&f_E=2%2C3%2C4"
+        ],
+        [
+          "MyCareersFuture - React (newest first)",
+          "https://www.mycareersfuture.gov.sg/search?search=react&sortBy=new_posting_date"
+        ],
+        [
+          "NodeFlair - React",
+          "https://nodeflair.com/jobs?query=react"
+        ]
+      ]
+    },
+    {
+      "key": "jp",
+      "name": "Japan",
+      "flag": "🇯🇵",
+      "group": "Asia-Pacific",
+      "locations": [
+        "japan",
+        "tokyo",
+        "osaka",
+        "fukuoka",
+        "kyoto",
+        "yokohama"
+      ],
+      "language": {
+        "name": "Japanese",
+        "terms": [
+          "jlpt",
+          "business level japanese",
+          "business-level japanese"
+        ]
+      },
+      "boards": [
+        [
+          "Japan Dev - English-speaking jobs",
+          "https://japan-dev.com/jobs"
+        ],
+        [
+          "TokyoDev - jobs",
+          "https://www.tokyodev.com/jobs"
+        ],
+        [
+          "LinkedIn - React developer, Japan (past week)",
+          "https://www.linkedin.com/jobs/search/?keywords=react%20developer&location=Japan&f_TPR=r604800&f_E=2%2C3%2C4"
+        ]
+      ]
+    },
+    {
+      "key": "au",
+      "name": "Australia",
+      "flag": "🇦🇺",
+      "group": "Asia-Pacific",
+      "locations": [
+        "australia",
+        "sydney",
+        "melbourne",
+        "brisbane",
+        "perth",
+        "adelaide",
+        "canberra"
+      ],
+      "nationality": "Australian",
+      "citizens_only": [
+        "Australian citizens only",
+        "must be an Australian citizen",
+        "Australian citizenship required",
+        "baseline clearance",
+        "NV1",
+        "security clearance"
+      ],
+      "boards": [
+        [
+          "LinkedIn - React developer, Australia (past week)",
+          "https://www.linkedin.com/jobs/search/?keywords=react%20developer&location=Australia&f_TPR=r604800&f_E=2%2C3%2C4"
+        ],
+        [
+          "SEEK - React developer (past week)",
+          "https://www.seek.com.au/react-developer-jobs?daterange=7"
+        ],
+        [
+          "Indeed Australia - React developer (past week)",
+          "https://au.indeed.com/jobs?q=react+developer&fromage=7&sort=date"
+        ]
+      ]
+    },
+    {
+      "key": "ca",
+      "name": "Canada",
+      "flag": "🇨🇦",
+      "group": "North America",
+      "locations": [
+        "canada",
+        "toronto",
+        "vancouver",
+        "montreal",
+        "montréal",
+        "ottawa",
+        "waterloo",
+        "calgary",
+        "edmonton"
+      ],
+      "nationality": "Canadian",
+      "language": {
+        "name": "French"
+      },
+      "boards": [
+        [
+          "LinkedIn - React developer, Canada (past week)",
+          "https://www.linkedin.com/jobs/search/?keywords=react%20developer&location=Canada&f_TPR=r604800&f_E=2%2C3%2C4"
+        ],
+        [
+          "Indeed Canada - React developer (past week)",
+          "https://ca.indeed.com/jobs?q=react+developer&fromage=7&sort=date"
+        ]
+      ]
+    },
+    {
+      "key": "us",
+      "name": "United States",
+      "flag": "🇺🇸",
+      "group": "North America",
+      "locations": [
+        "united states",
+        "usa",
+        "us",
+        "new york",
+        "san francisco",
+        "seattle",
+        "austin",
+        "boston",
+        "chicago",
+        "los angeles",
+        "denver",
+        "atlanta",
+        "miami"
+      ],
+      "citizens_only": [
+        "US citizens only",
+        "U.S. citizens only",
+        "must be a US citizen",
+        "must be a U.S. citizen",
+        "security clearance",
+        "green card"
+      ],
+      "boards": [
+        [
+          "LinkedIn - React developer, United States (past week)",
+          "https://www.linkedin.com/jobs/search/?keywords=react%20developer&location=United%20States&f_TPR=r604800&f_E=2%2C3%2C4"
+        ],
+        [
+          "Indeed USA - React developer (past week)",
+          "https://www.indeed.com/jobs?q=react+developer&fromage=7&sort=date"
+        ]
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "name": "Acko",
+      "url": "https://www.acko.com/careers/",
+      "group": "India"
+    },
+    {
+      "name": "Airtel",
+      "url": "https://www.airtel.in/careers",
+      "group": "India"
+    },
+    {
+      "name": "Amazon India",
+      "url": "https://www.amazon.jobs/",
+      "group": "India"
+    },
+    {
+      "name": "American Express",
+      "url": "https://www.americanexpress.com/en-us/careers/",
+      "group": "India"
+    },
+    {
+      "name": "Angel One",
+      "url": "https://www.angelone.in/careers",
+      "group": "India"
+    },
+    {
+      "name": "Apna",
+      "url": "https://apna.co/careers",
+      "group": "India"
+    },
+    {
+      "name": "Ather Energy",
+      "url": "https://www.atherenergy.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "Axis Bank",
+      "url": "https://www.axisbank.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "Bajaj Finserv",
+      "url": "https://www.bajajfinserv.in/careers",
+      "group": "India"
+    },
+    {
+      "name": "Bandhan Bank",
+      "url": "https://bandhanbank.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "BharatPe",
+      "url": "https://bharatpe.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "BigBasket",
+      "url": "https://www.bigbasket.com/careers/",
+      "group": "India"
+    },
+    {
+      "name": "BlackBuck",
+      "url": "https://www.blackbuck.com/",
+      "group": "India"
+    },
+    {
+      "name": "Blinkit",
+      "url": "https://blinkit.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "boAt",
+      "url": "https://www.boat-lifestyle.com/",
+      "group": "India"
+    },
+    {
+      "name": "BookMyShow",
+      "url": "https://in.bookmyshow.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "Bosch India",
+      "url": "https://www.bosch.in/careers/",
+      "group": "India"
+    },
+    {
+      "name": "BrowserStack",
+      "url": "https://www.browserstack.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "BSE",
+      "url": "https://www.bseindia.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "BYJU'S",
+      "url": "https://byjus.com/careers/",
+      "group": "India"
+    },
+    {
+      "name": "CAMS",
+      "url": "https://www.camsonline.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "Capillary Technologies",
+      "url": "https://www.capillarytech.com/careers/",
+      "group": "India"
+    },
+    {
+      "name": "CarDekho",
+      "url": "https://www.cardekho.com/",
+      "group": "India"
+    },
+    {
+      "name": "Cashfree Payments",
+      "url": "https://www.cashfree.com/careers/",
+      "group": "India"
+    },
+    {
+      "name": "Chargebee",
+      "url": "https://www.chargebee.com/company/careers/",
+      "group": "India"
+    },
+    {
+      "name": "Classplus",
+      "url": "https://classplusapp.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "Cleartrip",
+      "url": "https://www.cleartrip.com/",
+      "group": "India"
+    },
+    {
+      "name": "Clevertap",
+      "url": "https://clevertap.com/careers/",
+      "group": "India"
+    },
+    {
+      "name": "Coding Ninjas",
+      "url": "https://www.codingninjas.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "Cuemath",
+      "url": "https://www.cuemath.com/",
+      "group": "India"
+    },
+    {
+      "name": "Cult.fit",
+      "url": "https://www.cult.fit/careers",
+      "group": "India"
+    },
+    {
+      "name": "Cyient",
+      "url": "https://www.cyient.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "Dailyhunt (VerSe)",
+      "url": "https://www.verse.in/",
+      "group": "India"
+    },
+    {
+      "name": "Darwinbox",
+      "url": "https://darwinbox.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "Delhivery",
+      "url": "https://www.delhivery.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "Digit Insurance",
+      "url": "https://www.godigit.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "Disney Hotstar",
+      "url": "https://jobs.disneycareers.com/",
+      "group": "India"
+    },
+    {
+      "name": "Dream11",
+      "url": "https://www.dreamsports.group/",
+      "group": "India"
+    },
+    {
+      "name": "EaseMyTrip",
+      "url": "https://www.easemytrip.com/",
+      "group": "India"
+    },
+    {
+      "name": "Ecom Express",
+      "url": "https://www.ecomexpress.in/careers/",
+      "group": "India"
+    },
+    {
+      "name": "Eightfold AI",
+      "url": "https://eightfold.ai/about/careers/",
+      "group": "India"
+    },
+    {
+      "name": "Eruditus",
+      "url": "https://www.eruditus.com/careers/",
+      "group": "India"
+    },
+    {
+      "name": "Federal Bank",
+      "url": "https://www.federalbank.co.in/careers",
+      "group": "India"
+    },
+    {
+      "name": "Fi Money",
+      "url": "https://fi.money/careers",
+      "group": "India"
+    },
+    {
+      "name": "FirstCry",
+      "url": "https://www.firstcry.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "Flipkart",
+      "url": "https://www.flipkartcareers.com/",
+      "group": "India"
+    },
+    {
+      "name": "Fractal Analytics",
+      "url": "https://fractal.ai/careers/",
+      "group": "India"
+    },
+    {
+      "name": "Games24x7",
+      "url": "https://www.games24x7.com/",
+      "group": "India"
+    },
+    {
+      "name": "Goldman Sachs India",
+      "url": "https://www.goldmansachs.com/careers/",
+      "group": "India"
+    },
+    {
+      "name": "Google India",
+      "url": "https://www.google.com/about/careers/applications/locations/india/",
+      "group": "India"
+    },
+    {
+      "name": "Great Learning",
+      "url": "https://www.mygreatlearning.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "Gupshup",
+      "url": "https://www.gupshup.io/careers",
+      "group": "India"
+    },
+    {
+      "name": "Happiest Minds",
+      "url": "https://www.happiestminds.com/careers/",
+      "group": "India"
+    },
+    {
+      "name": "Hasura",
+      "url": "https://hasura.io/careers/",
+      "group": "India"
+    },
+    {
+      "name": "HCLTech",
+      "url": "https://www.hcltech.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "HDFC Bank",
+      "url": "https://www.hdfcbank.com/personal/about-us/careers",
+      "group": "India"
+    },
+    {
+      "name": "HDFC Life",
+      "url": "https://www.hdfclife.com/",
+      "group": "India"
+    },
+    {
+      "name": "HealthifyMe",
+      "url": "https://www.healthifyme.com/careers/",
+      "group": "India"
+    },
+    {
+      "name": "Hexaware",
+      "url": "https://hexaware.com/careers/",
+      "group": "India"
+    },
+    {
+      "name": "Icertis",
+      "url": "https://www.icertis.com/company/careers/",
+      "group": "India"
+    },
+    {
+      "name": "ICICI Bank",
+      "url": "https://www.icicicareers.com/",
+      "group": "India"
+    },
+    {
+      "name": "ICICI Lombard",
+      "url": "https://www.icicilombard.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "IDFC First Bank",
+      "url": "https://www.idfcfirstbank.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "INDmoney",
+      "url": "https://www.indmoney.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "Info Edge (Naukri)",
+      "url": "https://www.infoedge.in/",
+      "group": "India"
+    },
+    {
+      "name": "Infosys",
+      "url": "https://www.infosys.com/careers/",
+      "group": "India"
+    },
+    {
+      "name": "Infra.Market",
+      "url": "https://infra.market/careers",
+      "group": "India"
+    },
+    {
+      "name": "Innovaccer",
+      "url": "https://innovaccer.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "Intuit",
+      "url": "https://jobs.intuit.com/",
+      "group": "India"
+    },
+    {
+      "name": "Jupiter",
+      "url": "https://jupiter.money/careers/",
+      "group": "India"
+    },
+    {
+      "name": "Juspay",
+      "url": "https://juspay.in/careers",
+      "group": "India"
+    },
+    {
+      "name": "Keka",
+      "url": "https://www.keka.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "KFin Technologies",
+      "url": "https://kfintech.com/",
+      "group": "India"
+    },
+    {
+      "name": "Khatabook",
+      "url": "https://khatabook.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "Kotak Mahindra Bank",
+      "url": "https://www.kotak.com/en/about-us/careers.html",
+      "group": "India"
+    },
+    {
+      "name": "KreditBee",
+      "url": "https://www.kreditbee.in/careers",
+      "group": "India"
+    },
+    {
+      "name": "Kuvera",
+      "url": "https://kuvera.in/careers",
+      "group": "India"
+    },
+    {
+      "name": "L&T Technology Services",
+      "url": "https://www.ltts.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "LeadSquared",
+      "url": "https://www.leadsquared.com/careers/",
+      "group": "India"
+    },
+    {
+      "name": "Leap Scholar",
+      "url": "https://leapscholar.com/",
+      "group": "India"
+    },
+    {
+      "name": "Lenskart",
+      "url": "https://www.lenskart.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "Licious",
+      "url": "https://www.licious.in/careers",
+      "group": "India"
+    },
+    {
+      "name": "Livspace",
+      "url": "https://www.livspace.com/in/careers",
+      "group": "India"
+    },
+    {
+      "name": "LTIMindtree",
+      "url": "https://www.ltimindtree.com/careers/",
+      "group": "India"
+    },
+    {
+      "name": "Magicbricks",
+      "url": "https://www.magicbricks.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "Mahindra",
+      "url": "https://www.mahindra.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "Mahindra Finance",
+      "url": "https://www.mahindrafinance.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "MakeMyTrip",
+      "url": "https://careers.makemytrip.com/",
+      "group": "India"
+    },
+    {
+      "name": "Mamaearth (Honasa)",
+      "url": "https://honasa.in/",
+      "group": "India"
+    },
+    {
+      "name": "MediBuddy",
+      "url": "https://www.medibuddy.in/careers",
+      "group": "India"
+    },
+    {
+      "name": "Mercedes-Benz R&D India",
+      "url": "https://www.mbrdi.co.in/careers/",
+      "group": "India"
+    },
+    {
+      "name": "Microsoft India",
+      "url": "https://careers.microsoft.com/v2/global/en/locations/india",
+      "group": "India"
+    },
+    {
+      "name": "Mintifi",
+      "url": "https://mintifi.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "MoEngage",
+      "url": "https://www.moengage.com/careers/",
+      "group": "India"
+    },
+    {
+      "name": "MoneyView",
+      "url": "https://moneyview.in/careers",
+      "group": "India"
+    },
+    {
+      "name": "Mphasis",
+      "url": "https://careers.mphasis.com/",
+      "group": "India"
+    },
+    {
+      "name": "MPL",
+      "url": "https://www.mpl.live/",
+      "group": "India"
+    },
+    {
+      "name": "Mu Sigma",
+      "url": "https://www.mu-sigma.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "Myntra",
+      "url": "https://careers.myntra.com/",
+      "group": "India"
+    },
+    {
+      "name": "Nazara Technologies",
+      "url": "https://www.nazara.com/careers/",
+      "group": "India"
+    },
+    {
+      "name": "NSE",
+      "url": "https://www.nseindia.com/",
+      "group": "India"
+    },
+    {
+      "name": "Nykaa",
+      "url": "https://www.nykaa.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "OfBusiness",
+      "url": "https://www.ofbusiness.com/",
+      "group": "India"
+    },
+    {
+      "name": "OkCredit",
+      "url": "https://okcredit.in/careers",
+      "group": "India"
+    },
+    {
+      "name": "Ola",
+      "url": "https://www.olacabs.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "Ola Electric",
+      "url": "https://www.olaelectric.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "Open Financial",
+      "url": "https://open.money/careers",
+      "group": "India"
+    },
+    {
+      "name": "OYO",
+      "url": "https://www.oyorooms.com/careers/",
+      "group": "India"
+    },
+    {
+      "name": "Paisabazaar",
+      "url": "https://www.paisabazaar.com/careers/",
+      "group": "India"
+    },
+    {
+      "name": "Perfios",
+      "url": "https://www.perfios.com/careers/",
+      "group": "India"
+    },
+    {
+      "name": "Persistent Systems",
+      "url": "https://www.persistent.com/careers/",
+      "group": "India"
+    },
+    {
+      "name": "PharmEasy",
+      "url": "https://pharmeasy.in/careers",
+      "group": "India"
+    },
+    {
+      "name": "PhonePe",
+      "url": "https://www.phonepe.com/careers/",
+      "group": "India"
+    },
+    {
+      "name": "PhysicsWallah",
+      "url": "https://www.pw.live/",
+      "group": "India"
+    },
+    {
+      "name": "Pine Labs",
+      "url": "https://www.pinelabs.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "PolicyBazaar",
+      "url": "https://www.policybazaar.com/careers/",
+      "group": "India"
+    },
+    {
+      "name": "Postman",
+      "url": "https://www.postman.com/company/careers/",
+      "group": "India"
+    },
+    {
+      "name": "Practo",
+      "url": "https://www.practo.com/company/careers",
+      "group": "India"
+    },
+    {
+      "name": "Pristyn Care",
+      "url": "https://www.pristyncare.com/",
+      "group": "India"
+    },
+    {
+      "name": "Rapido",
+      "url": "https://www.rapido.bike/",
+      "group": "India"
+    },
+    {
+      "name": "RBL Bank",
+      "url": "https://www.rblbank.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "RedBus",
+      "url": "https://www.redbus.in/info/careers",
+      "group": "India"
+    },
+    {
+      "name": "Reliance Jio",
+      "url": "https://careers.jio.com/",
+      "group": "India"
+    },
+    {
+      "name": "Samsung R&D India",
+      "url": "https://www.samsung.com/in/about-us/careers/",
+      "group": "India"
+    },
+    {
+      "name": "SAP Labs India",
+      "url": "https://jobs.sap.com/",
+      "group": "India"
+    },
+    {
+      "name": "SBI",
+      "url": "https://sbi.co.in/web/careers",
+      "group": "India"
+    },
+    {
+      "name": "Scaler",
+      "url": "https://www.scaler.com/careers/",
+      "group": "India"
+    },
+    {
+      "name": "Setu",
+      "url": "https://setu.co/careers",
+      "group": "India"
+    },
+    {
+      "name": "Shadowfax",
+      "url": "https://www.shadowfax.in/careers",
+      "group": "India"
+    },
+    {
+      "name": "Sharechat",
+      "url": "https://sharechat.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "Shiprocket",
+      "url": "https://www.shiprocket.in/",
+      "group": "India"
+    },
+    {
+      "name": "Simplilearn",
+      "url": "https://www.simplilearn.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "Smallcase",
+      "url": "https://www.smallcase.com/",
+      "group": "India"
+    },
+    {
+      "name": "Sony Pictures Networks India",
+      "url": "https://www.sonyliv.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "Spinny",
+      "url": "https://www.spinny.com/careers/",
+      "group": "India"
+    },
+    {
+      "name": "Sprinklr",
+      "url": "https://www.sprinklr.com/careers/",
+      "group": "India"
+    },
+    {
+      "name": "Square Yards",
+      "url": "https://www.squareyards.com/",
+      "group": "India"
+    },
+    {
+      "name": "Swiggy Instamart",
+      "url": "https://careers.swiggy.com/",
+      "group": "India"
+    },
+    {
+      "name": "Tata 1mg",
+      "url": "https://www.1mg.com/",
+      "group": "India"
+    },
+    {
+      "name": "Tata Digital",
+      "url": "https://www.tatadigital.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "Tata Elxsi",
+      "url": "https://www.tataelxsi.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "Tata Motors",
+      "url": "https://careers.tatamotors.com/",
+      "group": "India"
+    },
+    {
+      "name": "TCS",
+      "url": "https://www.tcs.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "Teachmint",
+      "url": "https://www.teachmint.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "Tech Mahindra",
+      "url": "https://careers.techmahindra.com/",
+      "group": "India"
+    },
+    {
+      "name": "Tiger Analytics",
+      "url": "https://www.tigeranalytics.com/careers/",
+      "group": "India"
+    },
+    {
+      "name": "Udaan",
+      "url": "https://udaan.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "Uniphore",
+      "url": "https://www.uniphore.com/careers/",
+      "group": "India"
+    },
+    {
+      "name": "upGrad",
+      "url": "https://www.upgrad.com/careers/",
+      "group": "India"
+    },
+    {
+      "name": "Urban Company",
+      "url": "https://www.urbancompany.com/",
+      "group": "India"
+    },
+    {
+      "name": "Vedantu",
+      "url": "https://www.vedantu.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "Vymo",
+      "url": "https://getvymo.com/",
+      "group": "India"
+    },
+    {
+      "name": "Walmart Global Tech India",
+      "url": "https://careers.walmart.com/technology",
+      "group": "India"
+    },
+    {
+      "name": "WebEngage",
+      "url": "https://webengage.com/careers/",
+      "group": "India"
+    },
+    {
+      "name": "Wipro",
+      "url": "https://careers.wipro.com/",
+      "group": "India"
+    },
+    {
+      "name": "Xpressbees",
+      "url": "https://www.xpressbees.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "Yellow.ai",
+      "url": "https://yellow.ai/",
+      "group": "India"
+    },
+    {
+      "name": "Yes Bank",
+      "url": "https://www.yesbank.in/careers",
+      "group": "India"
+    },
+    {
+      "name": "Zee Entertainment",
+      "url": "https://www.zee.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "Zensar",
+      "url": "https://www.zensar.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "Zepto",
+      "url": "https://www.zeptonow.com/careers",
+      "group": "India"
+    },
+    {
+      "name": "Zerodha",
+      "url": "https://zerodha.com/careers/",
+      "group": "India"
+    },
+    {
+      "name": "Zetwerk",
+      "url": "https://www.zetwerk.com/careers/",
+      "group": "India"
+    },
+    {
+      "name": "Zoho",
+      "url": "https://www.zoho.com/careers/",
+      "group": "India"
+    },
+    {
+      "name": "Zomato (Eternal)",
+      "url": "https://www.eternal.com/careers/",
+      "group": "India"
+    },
+    {
+      "name": "Zupee",
+      "url": "https://www.zupee.com/",
+      "group": "India"
+    },
+    {
+      "name": "Accenture",
+      "url": "https://www.accenture.com/in-en/careers",
+      "group": "Global"
+    },
+    {
+      "name": "Afterpay",
+      "url": "https://www.afterpay.com/careers",
+      "group": "Global"
+    },
+    {
+      "name": "Airbus",
+      "url": "https://www.airbus.com/en/careers",
+      "group": "Global"
+    },
+    {
+      "name": "Akamai",
+      "url": "https://www.akamai.com/careers",
+      "group": "Global"
+    },
+    {
+      "name": "AMD",
+      "url": "https://careers.amd.com/",
+      "group": "Global"
+    },
+    {
+      "name": "Anghami",
+      "url": "https://www.anghami.com/careers",
+      "group": "Global"
+    },
+    {
+      "name": "ASML",
+      "url": "https://www.asml.com/en/careers",
+      "group": "Global"
+    },
+    {
+      "name": "Bayut Dubizzle",
+      "url": "https://www.dubizzlegroup.com/careers",
+      "group": "Global"
+    },
+    {
+      "name": "Bloomberg",
+      "url": "https://careers.bloomberg.com/",
+      "group": "Global"
+    },
+    {
+      "name": "Booking.com",
+      "url": "https://careers.booking.com/",
+      "group": "Global"
+    },
+    {
+      "name": "Capgemini",
+      "url": "https://www.capgemini.com/careers/",
+      "group": "Global"
+    },
+    {
+      "name": "Checkout.com",
+      "url": "https://www.checkout.com/careers",
+      "group": "Global"
+    },
+    {
+      "name": "Cognizant",
+      "url": "https://careers.cognizant.com/",
+      "group": "Global"
+    },
+    {
+      "name": "Comcast",
+      "url": "https://jobs.comcast.com/",
+      "group": "Global"
+    },
+    {
+      "name": "Commonwealth Bank",
+      "url": "https://www.commbank.com.au/about-us/careers.html",
+      "group": "Global"
+    },
+    {
+      "name": "Dell",
+      "url": "https://jobs.dell.com/",
+      "group": "Global"
+    },
+    {
+      "name": "Deloitte",
+      "url": "https://www.deloitte.com/global/en/careers.html",
+      "group": "Global"
+    },
+    {
+      "name": "Electronic Arts",
+      "url": "https://ea.gr8people.com/jobs",
+      "group": "Global"
+    },
+    {
+      "name": "Emirates NBD",
+      "url": "https://www.emiratesnbd.com/en/careers",
+      "group": "Global"
+    },
+    {
+      "name": "Ericsson",
+      "url": "https://www.ericsson.com/en/careers",
+      "group": "Global"
+    },
+    {
+      "name": "Fiserv",
+      "url": "https://www.fiserv.com/en/about-fiserv/careers.html",
+      "group": "Global"
+    },
+    {
+      "name": "GE Aerospace",
+      "url": "https://www.geaerospace.com/careers",
+      "group": "Global"
+    },
+    {
+      "name": "Genpact",
+      "url": "https://www.genpact.com/careers",
+      "group": "Global"
+    },
+    {
+      "name": "Gojek",
+      "url": "https://www.gojek.com/en-id/careers/",
+      "group": "Global"
+    },
+    {
+      "name": "Hitachi",
+      "url": "https://www.hitachi.com/",
+      "group": "Global"
+    },
+    {
+      "name": "Honeywell",
+      "url": "https://careers.honeywell.com/",
+      "group": "Global"
+    },
+    {
+      "name": "HSBC",
+      "url": "https://www.hsbc.com/careers",
+      "group": "Global"
+    },
+    {
+      "name": "ING",
+      "url": "https://www.ing.jobs/",
+      "group": "Global"
+    },
+    {
+      "name": "Jahez",
+      "url": "https://www.jahez.net/careers",
+      "group": "Global"
+    },
+    {
+      "name": "Juniper",
+      "url": "https://www.juniper.net/us/en/company/careers.html",
+      "group": "Global"
+    },
+    {
+      "name": "Kitopi",
+      "url": "https://www.kitopi.com/careers",
+      "group": "Global"
+    },
+    {
+      "name": "Klarna",
+      "url": "https://www.klarna.com/careers/",
+      "group": "Global"
+    },
+    {
+      "name": "Lazada",
+      "url": "https://www.lazada.com/en/careers/",
+      "group": "Global"
+    },
+    {
+      "name": "LINE Yahoo",
+      "url": "https://www.lycorp.co.jp/en/recruit/",
+      "group": "Global"
+    },
+    {
+      "name": "Lloyds Technology Centre",
+      "url": "https://www.lloydsbankinggroup.com/careers.html",
+      "group": "Global"
+    },
+    {
+      "name": "Macquarie",
+      "url": "https://www.macquarie.com/careers.html",
+      "group": "Global"
+    },
+    {
+      "name": "Meta",
+      "url": "https://www.metacareers.com/",
+      "group": "Global"
+    },
+    {
+      "name": "Moody's",
+      "url": "https://careers.moodys.com/",
+      "group": "Global"
+    },
+    {
+      "name": "Namshi",
+      "url": "https://www.namshi.com/careers",
+      "group": "Global"
+    },
+    {
+      "name": "Nasdaq",
+      "url": "https://www.nasdaq.com/careers",
+      "group": "Global"
+    },
+    {
+      "name": "NatWest",
+      "url": "https://jobs.natwestgroup.com/",
+      "group": "Global"
+    },
+    {
+      "name": "NetApp",
+      "url": "https://careers.netapp.com/",
+      "group": "Global"
+    },
+    {
+      "name": "Nokia",
+      "url": "https://www.nokia.com/about-us/careers/",
+      "group": "Global"
+    },
+    {
+      "name": "Noon",
+      "url": "https://www.noon.com/careers/",
+      "group": "Global"
+    },
+    {
+      "name": "OpenText",
+      "url": "https://careers.opentext.com/",
+      "group": "Global"
+    },
+    {
+      "name": "Property Finder",
+      "url": "https://www.propertyfinder.ae/en/careers",
+      "group": "Global"
+    },
+    {
+      "name": "Rabobank",
+      "url": "https://www.rabobank.com/careers",
+      "group": "Global"
+    },
+    {
+      "name": "Rakuten",
+      "url": "https://global.rakuten.com/corp/careers/",
+      "group": "Global"
+    },
+    {
+      "name": "Revolut",
+      "url": "https://www.revolut.com/careers/",
+      "group": "Global"
+    },
+    {
+      "name": "Samsung SDS",
+      "url": "https://www.samsungsds.com/en/careers/careers.html",
+      "group": "Global"
+    },
+    {
+      "name": "Sary",
+      "url": "https://sary.com/careers",
+      "group": "Global"
+    },
+    {
+      "name": "Sea Group",
+      "url": "https://www.sea.com/careers",
+      "group": "Global"
+    },
+    {
+      "name": "ServiceNow",
+      "url": "https://careers.servicenow.com/",
+      "group": "Global"
+    },
+    {
+      "name": "Shopee",
+      "url": "https://careers.shopee.sg/",
+      "group": "Global"
+    },
+    {
+      "name": "Shopify",
+      "url": "https://www.shopify.com/careers",
+      "group": "Global"
+    },
+    {
+      "name": "Siemens",
+      "url": "https://jobs.siemens.com/",
+      "group": "Global"
+    },
+    {
+      "name": "Siemens Healthineers",
+      "url": "https://www.siemens-healthineers.com/careers",
+      "group": "Global"
+    },
+    {
+      "name": "Standard Chartered",
+      "url": "https://www.sc.com/en/careers/",
+      "group": "Global"
+    },
+    {
+      "name": "STC",
+      "url": "https://www.stc.com.sa/careers",
+      "group": "Global"
+    },
+    {
+      "name": "Synopsys",
+      "url": "https://careers.synopsys.com/",
+      "group": "Global"
+    },
+    {
+      "name": "Tabby",
+      "url": "https://careers.tabby.ai/",
+      "group": "Global"
+    },
+    {
+      "name": "Talabat",
+      "url": "https://www.talabat.com/",
+      "group": "Global"
+    },
+    {
+      "name": "Tata Consultancy Services Global",
+      "url": "https://www.tcs.com/careers",
+      "group": "Global"
+    },
+    {
+      "name": "Telstra",
+      "url": "https://www.telstra.com.au/",
+      "group": "Global"
+    },
+    {
+      "name": "Tesco",
+      "url": "https://www.tesco-careers.com/",
+      "group": "Global"
+    },
+    {
+      "name": "Tesla",
+      "url": "https://www.tesla.com/careers/search/?query=software&country=IN",
+      "group": "Global"
+    },
+    {
+      "name": "Texas Instruments",
+      "url": "https://careers.ti.com/",
+      "group": "Global"
+    },
+    {
+      "name": "Tokopedia",
+      "url": "https://www.tokopedia.com/careers/",
+      "group": "Global"
+    },
+    {
+      "name": "Toyota",
+      "url": "https://www.toyota-global.com/company/careers/",
+      "group": "Global"
+    },
+    {
+      "name": "Traveloka",
+      "url": "https://careers.traveloka.com/",
+      "group": "Global"
+    },
+    {
+      "name": "Uber",
+      "url": "https://www.uber.com/us/en/careers/",
+      "group": "Global"
+    },
+    {
+      "name": "UnitedHealth/Optum",
+      "url": "https://careers.unitedhealthgroup.com/",
+      "group": "Global"
+    },
+    {
+      "name": "VMware Broadcom",
+      "url": "https://careers.vmware.com/",
+      "group": "Global"
+    },
+    {
+      "name": "Wayfair",
+      "url": "https://www.aboutwayfair.com/",
+      "group": "Global"
+    },
+    {
+      "name": "Zalando",
+      "url": "https://jobs.zalando.com/",
+      "group": "Global"
+    },
+    {
+      "name": "Zebra",
+      "url": "https://zebra.wd1.myworkdayjobs.com/",
+      "group": "Global"
+    },
+    {
+      "name": "Zip Co",
+      "url": "https://zip.co/careers",
+      "group": "Global"
+    }
+  ],
+  "feeds": [
+    {
+      "ats": "greenhouse",
+      "slug": "stripe",
+      "name": "Stripe",
+      "fintech": true,
+      "sector": "Payments"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "razorpaysoftwareprivatelimited",
+      "name": "Razorpay",
+      "fintech": true,
+      "sector": "Payments"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "groww",
+      "name": "Groww",
+      "fintech": true,
+      "sector": "Investing"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "inmobi",
+      "name": "InMobi"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "devrev",
+      "name": "DevRev"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "observeai",
+      "name": "Observe.AI"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "truecaller",
+      "name": "Truecaller"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "mongodb",
+      "name": "MongoDB"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "okta",
+      "name": "Okta"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "datadog",
+      "name": "Datadog"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "elastic",
+      "name": "Elastic"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "celonis",
+      "name": "Celonis"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "vercel",
+      "name": "Vercel"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "careem",
+      "name": "Careem"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "tamara",
+      "name": "Tamara",
+      "fintech": true,
+      "sector": "BNPL"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "thunes",
+      "name": "Thunes",
+      "fintech": true,
+      "sector": "Payments"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "xendit",
+      "name": "Xendit",
+      "fintech": true,
+      "sector": "Payments"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "adyen",
+      "name": "Adyen",
+      "fintech": true,
+      "sector": "Payments"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "catawiki",
+      "name": "Catawiki"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "traderepublicbank",
+      "name": "Trade Republic",
+      "fintech": true,
+      "sector": "Investing"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "n26",
+      "name": "N26",
+      "fintech": true,
+      "sector": "Neobank"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "raisin",
+      "name": "Raisin",
+      "fintech": true,
+      "sector": "Investing"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "hellofresh",
+      "name": "HelloFresh"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "contentful",
+      "name": "Contentful"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "commercetools",
+      "name": "commercetools"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "sumup",
+      "name": "SumUp",
+      "fintech": true,
+      "sector": "Payments"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "intercom",
+      "name": "Intercom"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "tines",
+      "name": "Tines"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "flipdish",
+      "name": "Flipdish"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "deliveroo",
+      "name": "Deliveroo"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "monzo",
+      "name": "Monzo",
+      "fintech": true,
+      "sector": "Neobank"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "gocardless",
+      "name": "GoCardless",
+      "fintech": true,
+      "sector": "Payments"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "truelayer",
+      "name": "TrueLayer",
+      "fintech": true,
+      "sector": "Infrastructure"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "eucalyptus",
+      "name": "Eucalyptus"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "mentimeter",
+      "name": "Mentimeter"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "trustpilot",
+      "name": "Trustpilot"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "proton",
+      "name": "Proton"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "scandit",
+      "name": "Scandit"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "block",
+      "name": "Block",
+      "fintech": true,
+      "sector": "Payments"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "cultureamp",
+      "name": "Culture Amp"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "buildkite",
+      "name": "Buildkite"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "faire",
+      "name": "Faire"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "hootsuite",
+      "name": "Hootsuite"
+    },
+    {
+      "ats": "lever",
+      "slug": "cred",
+      "name": "CRED",
+      "fintech": true,
+      "sector": "Payments"
+    },
+    {
+      "ats": "lever",
+      "slug": "meesho",
+      "name": "Meesho"
+    },
+    {
+      "ats": "lever",
+      "slug": "zeta",
+      "name": "Zeta",
+      "fintech": true,
+      "sector": "Infrastructure"
+    },
+    {
+      "ats": "lever",
+      "slug": "nium",
+      "name": "Nium",
+      "fintech": true,
+      "sector": "Payments"
+    },
+    {
+      "ats": "lever",
+      "slug": "ninjavan",
+      "name": "Ninja Van"
+    },
+    {
+      "ats": "lever",
+      "slug": "spotify",
+      "name": "Spotify"
+    },
+    {
+      "ats": "lever",
+      "slug": "cartrawler",
+      "name": "CarTrawler"
+    },
+    {
+      "ats": "lever",
+      "slug": "zopa",
+      "name": "Zopa",
+      "fintech": true,
+      "sector": "Lending"
+    },
+    {
+      "ats": "lever",
+      "slug": "mable",
+      "name": "Mable"
+    },
+    {
+      "ats": "lever",
+      "slug": "deputy",
+      "name": "Deputy"
+    },
+    {
+      "ats": "lever",
+      "slug": "immutable",
+      "name": "Immutable"
+    },
+    {
+      "ats": "lever",
+      "slug": "waveapps",
+      "name": "Wave",
+      "fintech": true,
+      "sector": "Payments"
+    },
+    {
+      "ats": "ashby",
+      "slug": "atlan",
+      "name": "Atlan"
+    },
+    {
+      "ats": "ashby",
+      "slug": "airwallex",
+      "name": "Airwallex",
+      "fintech": true,
+      "sector": "Payments"
+    },
+    {
+      "ats": "ashby",
+      "slug": "ziina",
+      "name": "Ziina",
+      "fintech": true,
+      "sector": "Payments"
+    },
+    {
+      "ats": "ashby",
+      "slug": "leantech",
+      "name": "Lean Technologies",
+      "fintech": true,
+      "sector": "Infrastructure"
+    },
+    {
+      "ats": "ashby",
+      "slug": "mollie",
+      "name": "Mollie",
+      "fintech": true,
+      "sector": "Payments"
+    },
+    {
+      "ats": "ashby",
+      "slug": "doctolib",
+      "name": "Doctolib"
+    },
+    {
+      "ats": "ashby",
+      "slug": "getyourguide",
+      "name": "GetYourGuide"
+    },
+    {
+      "ats": "ashby",
+      "slug": "forto",
+      "name": "Forto"
+    },
+    {
+      "ats": "ashby",
+      "slug": "qonto",
+      "name": "Qonto",
+      "fintech": true,
+      "sector": "Neobank"
+    },
+    {
+      "ats": "ashby",
+      "slug": "pleo",
+      "name": "Pleo",
+      "fintech": true,
+      "sector": "Cards"
+    },
+    {
+      "ats": "ashby",
+      "slug": "paddle",
+      "name": "Paddle",
+      "fintech": true,
+      "sector": "Payments"
+    },
+    {
+      "ats": "ashby",
+      "slug": "lendable",
+      "name": "Lendable",
+      "fintech": true,
+      "sector": "Lending"
+    },
+    {
+      "ats": "ashby",
+      "slug": "wayflyer",
+      "name": "Wayflyer",
+      "fintech": true,
+      "sector": "Lending"
+    },
+    {
+      "ats": "ashby",
+      "slug": "workhuman",
+      "name": "Workhuman"
+    },
+    {
+      "ats": "ashby",
+      "slug": "legora",
+      "name": "Legora"
+    },
+    {
+      "ats": "ashby",
+      "slug": "trustly",
+      "name": "Trustly",
+      "fintech": true,
+      "sector": "Payments"
+    },
+    {
+      "ats": "ashby",
+      "slug": "toogoodtogo",
+      "name": "Too Good To Go"
+    },
+    {
+      "ats": "ashby",
+      "slug": "frontify",
+      "name": "Frontify"
+    },
+    {
+      "ats": "ashby",
+      "slug": "airtasker",
+      "name": "Airtasker"
+    },
+    {
+      "ats": "ashby",
+      "slug": "cohere",
+      "name": "Cohere"
+    },
+    {
+      "ats": "ashby",
+      "slug": "wealthsimple",
+      "name": "Wealthsimple",
+      "fintech": true,
+      "sector": "Investing"
+    },
+    {
+      "ats": "ashby",
+      "slug": "1password",
+      "name": "1Password"
+    },
+    {
+      "ats": "ashby",
+      "slug": "jobber",
+      "name": "Jobber"
+    },
+    {
+      "ats": "ashby",
+      "slug": "trulioo",
+      "name": "Trulioo",
+      "fintech": true,
+      "sector": "Infrastructure"
+    },
+    {
+      "ats": "ashby",
+      "slug": "benevity",
+      "name": "Benevity"
+    },
+    {
+      "ats": "ashby",
+      "slug": "thinkific",
+      "name": "Thinkific"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "Swiggy",
+      "name": "Swiggy"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "Freshworks",
+      "name": "Freshworks"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "Grab",
+      "name": "Grab"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "DeliveryHero",
+      "name": "Delivery Hero"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "Wise",
+      "name": "Wise",
+      "fintech": true,
+      "sector": "Payments"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "Canva",
+      "name": "Canva"
+    },
+    {
+      "ats": "workable",
+      "slug": "mercari",
+      "name": "Mercari"
+    },
+    {
+      "ats": "workable",
+      "slug": "lucidya",
+      "name": "Lucidya"
+    },
+    {
+      "ats": "workable",
+      "slug": "foodics",
+      "name": "Foodics"
+    },
+    {
+      "ats": "workable",
+      "slug": "fundingsocieties",
+      "name": "Funding Societies",
+      "fintech": true,
+      "sector": "Lending"
+    },
+    {
+      "ats": "lever",
+      "slug": "paytm",
+      "name": "Paytm",
+      "fintech": true,
+      "sector": "Payments"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "slice",
+      "name": "Slice",
+      "fintech": true,
+      "sector": "Neobank"
+    },
+    {
+      "ats": "ashby",
+      "slug": "navi",
+      "name": "Navi",
+      "fintech": true,
+      "sector": "Lending"
+    },
+    {
+      "ats": "lever",
+      "slug": "fampay",
+      "name": "FamPay",
+      "fintech": true,
+      "sector": "Payments"
+    },
+    {
+      "ats": "ashby",
+      "slug": "aspora",
+      "name": "Aspora",
+      "fintech": true,
+      "sector": "Remittance"
+    },
+    {
+      "ats": "ashby",
+      "slug": "thndr",
+      "name": "Thndr",
+      "fintech": true,
+      "sector": "Investing"
+    },
+    {
+      "ats": "workable",
+      "slug": "2c2p",
+      "name": "2C2P",
+      "fintech": true,
+      "sector": "Payments"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "solarisbank",
+      "name": "Solaris",
+      "fintech": true,
+      "sector": "Infrastructure"
+    },
+    {
+      "ats": "ashby",
+      "slug": "primer",
+      "name": "Primer",
+      "fintech": true,
+      "sector": "Payments"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "cleo",
+      "name": "Cleo",
+      "fintech": true,
+      "sector": "Neobank"
+    },
+    {
+      "ats": "ashby",
+      "slug": "plaid",
+      "name": "Plaid",
+      "fintech": true,
+      "sector": "Infrastructure"
+    },
+    {
+      "ats": "ashby",
+      "slug": "lunar",
+      "name": "Lunar",
+      "fintech": true,
+      "sector": "Neobank"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "ebury",
+      "name": "Ebury",
+      "fintech": true,
+      "sector": "Payments"
+    },
+    {
+      "ats": "ashby",
+      "slug": "satispay",
+      "name": "Satispay",
+      "fintech": true,
+      "sector": "Payments"
+    },
+    {
+      "ats": "ashby",
+      "slug": "upvest",
+      "name": "Upvest",
+      "fintech": true,
+      "sector": "Investing"
+    },
+    {
+      "ats": "ashby",
+      "slug": "pliant",
+      "name": "Pliant",
+      "fintech": true,
+      "sector": "Cards"
+    },
+    {
+      "ats": "ashby",
+      "slug": "swan",
+      "name": "Swan",
+      "fintech": true,
+      "sector": "Infrastructure"
+    },
+    {
+      "ats": "ashby",
+      "slug": "alan",
+      "name": "Alan",
+      "fintech": true,
+      "sector": "Insurtech"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "tide",
+      "name": "Tide",
+      "fintech": true,
+      "sector": "Neobank"
+    },
+    {
+      "ats": "ashby",
+      "slug": "griffin",
+      "name": "Griffin",
+      "fintech": true,
+      "sector": "Bank"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "veriff",
+      "name": "Veriff",
+      "fintech": true,
+      "sector": "Infrastructure"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "fourthline",
+      "name": "Fourthline",
+      "fintech": true,
+      "sector": "Infrastructure"
+    },
+    {
+      "ats": "ashby",
+      "slug": "clearbank",
+      "name": "ClearBank",
+      "fintech": true,
+      "sector": "Bank"
+    },
+    {
+      "ats": "ashby",
+      "slug": "freetrade",
+      "name": "Freetrade",
+      "fintech": true,
+      "sector": "Investing"
+    },
+    {
+      "ats": "ashby",
+      "slug": "moneybox",
+      "name": "Moneybox",
+      "fintech": true,
+      "sector": "Investing"
+    },
+    {
+      "ats": "lever",
+      "slug": "brighte",
+      "name": "Brighte",
+      "fintech": true,
+      "sector": "Lending"
+    },
+    {
+      "ats": "lever",
+      "slug": "pexa",
+      "name": "Pexa",
+      "fintech": true,
+      "sector": "Infrastructure"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "ramp",
+      "name": "Ramp",
+      "fintech": true,
+      "sector": "Cards"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "brex",
+      "name": "Brex",
+      "fintech": true,
+      "sector": "Cards"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "mercury",
+      "name": "Mercury",
+      "fintech": true,
+      "sector": "Neobank"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "chime",
+      "name": "Chime",
+      "fintech": true,
+      "sector": "Neobank"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "affirm",
+      "name": "Affirm",
+      "fintech": true,
+      "sector": "BNPL"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "robinhood",
+      "name": "Robinhood",
+      "fintech": true,
+      "sector": "Investing"
+    },
+    {
+      "ats": "ashby",
+      "slug": "moderntreasury",
+      "name": "Modern Treasury",
+      "fintech": true,
+      "sector": "Infrastructure"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "carta",
+      "name": "Carta",
+      "fintech": true,
+      "sector": "Investing"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "gusto",
+      "name": "Gusto",
+      "fintech": true,
+      "sector": "Payroll"
+    },
+    {
+      "ats": "ashby",
+      "slug": "dave",
+      "name": "Dave",
+      "fintech": true,
+      "sector": "Neobank"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "sofi",
+      "name": "SoFi",
+      "fintech": true,
+      "sector": "Neobank"
+    },
+    {
+      "ats": "ashby",
+      "slug": "nubank",
+      "name": "Nubank",
+      "fintech": true,
+      "sector": "Neobank"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "betterment",
+      "name": "Betterment",
+      "fintech": true,
+      "sector": "Investing"
+    },
+    {
+      "ats": "lever",
+      "slug": "wealthfront",
+      "name": "Wealthfront",
+      "fintech": true,
+      "sector": "Investing"
+    },
+    {
+      "ats": "ashby",
+      "slug": "acorns",
+      "name": "Acorns",
+      "fintech": true,
+      "sector": "Investing"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "current",
+      "name": "Current",
+      "fintech": true,
+      "sector": "Neobank"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "step",
+      "name": "Step",
+      "fintech": true,
+      "sector": "Neobank"
+    },
+    {
+      "ats": "ashby",
+      "slug": "novo",
+      "name": "Novo",
+      "fintech": true,
+      "sector": "Neobank"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "payoneer",
+      "name": "Payoneer",
+      "fintech": true,
+      "sector": "Payments"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "billcom",
+      "name": "Bill",
+      "fintech": true,
+      "sector": "Payments"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "lithic",
+      "name": "Lithic",
+      "fintech": true,
+      "sector": "Cards"
+    },
+    {
+      "ats": "ashby",
+      "slug": "column",
+      "name": "Column",
+      "fintech": true,
+      "sector": "Bank"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "alloy",
+      "name": "Alloy",
+      "fintech": true,
+      "sector": "Infrastructure"
+    },
+    {
+      "ats": "ashby",
+      "slug": "socure",
+      "name": "Socure",
+      "fintech": true,
+      "sector": "Infrastructure"
+    },
+    {
+      "ats": "ashby",
+      "slug": "sardine",
+      "name": "Sardine",
+      "fintech": true,
+      "sector": "Infrastructure"
+    },
+    {
+      "ats": "workable",
+      "slug": "nuvei",
+      "name": "Nuvei",
+      "fintech": true,
+      "sector": "Payments"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "porter",
+      "name": "Porter"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "druva",
+      "name": "Druva"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "hackerrank",
+      "name": "HackerRank"
+    },
+    {
+      "ats": "lever",
+      "slug": "mindtickle",
+      "name": "MindTickle"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "highradius",
+      "name": "HighRadius",
+      "fintech": true,
+      "sector": "Infrastructure"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "rubrik",
+      "name": "Rubrik"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "netlify",
+      "name": "Netlify"
+    },
+    {
+      "ats": "ashby",
+      "slug": "supabase",
+      "name": "Supabase"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "gitlab",
+      "name": "GitLab"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "cloudflare",
+      "name": "Cloudflare"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "figma",
+      "name": "Figma"
+    },
+    {
+      "ats": "ashby",
+      "slug": "notion",
+      "name": "Notion"
+    },
+    {
+      "ats": "ashby",
+      "slug": "linear",
+      "name": "Linear"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "airtable",
+      "name": "Airtable"
+    },
+    {
+      "ats": "ashby",
+      "slug": "zapier",
+      "name": "Zapier"
+    },
+    {
+      "ats": "ashby",
+      "slug": "miro",
+      "name": "Miro"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "storyblok",
+      "name": "Storyblok"
+    },
+    {
+      "ats": "ashby",
+      "slug": "posthog",
+      "name": "PostHog"
+    },
+    {
+      "ats": "ashby",
+      "slug": "sentry",
+      "name": "Sentry"
+    },
+    {
+      "ats": "ashby",
+      "slug": "docker",
+      "name": "Docker"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "twilio",
+      "name": "Twilio"
+    },
+    {
+      "ats": "ashby",
+      "slug": "buffer",
+      "name": "Buffer"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "discord",
+      "name": "Discord"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "duolingo",
+      "name": "Duolingo"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "reddit",
+      "name": "Reddit"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "pinterest",
+      "name": "Pinterest"
+    },
+    {
+      "ats": "ashby",
+      "slug": "snyk",
+      "name": "Snyk"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "algolia",
+      "name": "Algolia"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "mixpanel",
+      "name": "Mixpanel"
+    },
+    {
+      "ats": "ashby",
+      "slug": "amplitude",
+      "name": "Amplitude"
+    },
+    {
+      "ats": "ashby",
+      "slug": "webflow",
+      "name": "Webflow"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "calendly",
+      "name": "Calendly"
+    },
+    {
+      "ats": "ashby",
+      "slug": "clickup",
+      "name": "ClickUp"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "asana",
+      "name": "Asana"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "smartsheet",
+      "name": "Smartsheet"
+    },
+    {
+      "ats": "lever",
+      "slug": "outreach",
+      "name": "Outreach"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "braze",
+      "name": "Braze"
+    },
+    {
+      "ats": "ashby",
+      "slug": "iterable",
+      "name": "Iterable"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "attentive",
+      "name": "Attentive"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "klaviyo",
+      "name": "Klaviyo"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "canonical",
+      "name": "Canonical"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "jetbrains",
+      "name": "JetBrains"
+    },
+    {
+      "ats": "ashby",
+      "slug": "gorgias",
+      "name": "Gorgias"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "mirakl",
+      "name": "Mirakl"
+    },
+    {
+      "ats": "ashby",
+      "slug": "backmarket",
+      "name": "Back Market"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "dataiku",
+      "name": "Dataiku"
+    },
+    {
+      "ats": "lever",
+      "slug": "contentsquare",
+      "name": "Contentsquare"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "wolt",
+      "name": "Wolt"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "typeform",
+      "name": "Typeform"
+    },
+    {
+      "ats": "ashby",
+      "slug": "synthesia",
+      "name": "Synthesia"
+    },
+    {
+      "ats": "ashby",
+      "slug": "elevenlabs",
+      "name": "ElevenLabs"
+    },
+    {
+      "ats": "workable",
+      "slug": "huggingface",
+      "name": "Hugging Face"
+    },
+    {
+      "ats": "ashby",
+      "slug": "perplexity",
+      "name": "Perplexity"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "anthropic",
+      "name": "Anthropic"
+    },
+    {
+      "ats": "ashby",
+      "slug": "openai",
+      "name": "OpenAI"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "scaleai",
+      "name": "Scale"
+    },
+    {
+      "ats": "ashby",
+      "slug": "replit",
+      "name": "Replit"
+    },
+    {
+      "ats": "ashby",
+      "slug": "temporal",
+      "name": "Temporal"
+    },
+    {
+      "ats": "ashby",
+      "slug": "clickhouse",
+      "name": "ClickHouse"
+    },
+    {
+      "ats": "lever",
+      "slug": "lalamove",
+      "name": "Lalamove"
+    },
+    {
+      "ats": "workable",
+      "slug": "ajaib",
+      "name": "Ajaib",
+      "fintech": true,
+      "sector": "Investing"
+    },
+    {
+      "ats": "workable",
+      "slug": "salla",
+      "name": "Salla"
+    },
+    {
+      "ats": "ashby",
+      "slug": "3ive",
+      "name": "3Ive"
+    },
+    {
+      "ats": "ashby",
+      "slug": "9-mothers",
+      "name": "9 Mothers"
+    },
+    {
+      "ats": "ashby",
+      "slug": "Authorium",
+      "name": "Authorium"
+    },
+    {
+      "ats": "ashby",
+      "slug": "Chestnut",
+      "name": "Chestnut",
+      "fintech": true,
+      "sector": "Insurtech"
+    },
+    {
+      "ats": "ashby",
+      "slug": "DeepL",
+      "name": "Deepl"
+    },
+    {
+      "ats": "ashby",
+      "slug": "Mapbox",
+      "name": "Mapbox"
+    },
+    {
+      "ats": "ashby",
+      "slug": "Mastra",
+      "name": "Mastra"
+    },
+    {
+      "ats": "ashby",
+      "slug": "Nango",
+      "name": "Nango"
+    },
+    {
+      "ats": "ashby",
+      "slug": "Pear-VC",
+      "name": "Pear VC"
+    },
+    {
+      "ats": "ashby",
+      "slug": "Railway",
+      "name": "Railway"
+    },
+    {
+      "ats": "ashby",
+      "slug": "Scholarly",
+      "name": "Scholarly"
+    },
+    {
+      "ats": "ashby",
+      "slug": "ScribdInc",
+      "name": "Scribd"
+    },
+    {
+      "ats": "ashby",
+      "slug": "Solace",
+      "name": "Solace"
+    },
+    {
+      "ats": "ashby",
+      "slug": "TonicAI",
+      "name": "Tonic.ai"
+    },
+    {
+      "ats": "ashby",
+      "slug": "aiuc",
+      "name": "AIUC"
+    },
+    {
+      "ats": "ashby",
+      "slug": "alembic",
+      "name": "Alembic"
+    },
+    {
+      "ats": "ashby",
+      "slug": "alternativepayments",
+      "name": "Alternative Payments",
+      "fintech": true,
+      "sector": "Payments"
+    },
+    {
+      "ats": "ashby",
+      "slug": "amo",
+      "name": "Amo"
+    },
+    {
+      "ats": "ashby",
+      "slug": "anterior",
+      "name": "Anterior"
+    },
+    {
+      "ats": "ashby",
+      "slug": "antithesis",
+      "name": "Antithesis"
+    },
+    {
+      "ats": "ashby",
+      "slug": "aptura",
+      "name": "Aptura"
+    },
+    {
+      "ats": "ashby",
+      "slug": "artificialanalysis",
+      "name": "Artificial Analysis"
+    },
+    {
+      "ats": "ashby",
+      "slug": "aureliussystems",
+      "name": "Aurelius Systems"
+    },
+    {
+      "ats": "ashby",
+      "slug": "bonfireanalytics",
+      "name": "Bonfire Analytics"
+    },
+    {
+      "ats": "ashby",
+      "slug": "chariotclaims",
+      "name": "Chariot"
+    },
+    {
+      "ats": "ashby",
+      "slug": "checkly",
+      "name": "Checkly"
+    },
+    {
+      "ats": "ashby",
+      "slug": "close",
+      "name": "Close"
+    },
+    {
+      "ats": "ashby",
+      "slug": "comity",
+      "name": "Comity"
+    },
+    {
+      "ats": "ashby",
+      "slug": "compa",
+      "name": "Compa"
+    },
+    {
+      "ats": "ashby",
+      "slug": "complement",
+      "name": "Complement"
+    },
+    {
+      "ats": "ashby",
+      "slug": "creditgenie",
+      "name": "Credit Genie",
+      "fintech": true,
+      "sector": "Lending"
+    },
+    {
+      "ats": "ashby",
+      "slug": "deepsetai",
+      "name": "deepset"
+    },
+    {
+      "ats": "ashby",
+      "slug": "deeter-analytics",
+      "name": "Deeter Analytics"
+    },
+    {
+      "ats": "ashby",
+      "slug": "ditto",
+      "name": "Ditto"
+    },
+    {
+      "ats": "ashby",
+      "slug": "duck-duck-go",
+      "name": "DuckDuckGo"
+    },
+    {
+      "ats": "ashby",
+      "slug": "eagle",
+      "name": "Eagle"
+    },
+    {
+      "ats": "ashby",
+      "slug": "equall",
+      "name": "Equall"
+    },
+    {
+      "ats": "ashby",
+      "slug": "footprint",
+      "name": "Footprint",
+      "fintech": true,
+      "sector": "Infrastructure"
+    },
+    {
+      "ats": "ashby",
+      "slug": "forus",
+      "name": "Forus"
+    },
+    {
+      "ats": "ashby",
+      "slug": "growfig",
+      "name": "Fig"
+    },
+    {
+      "ats": "ashby",
+      "slug": "hive.co",
+      "name": "Hive"
+    },
+    {
+      "ats": "ashby",
+      "slug": "hiya",
+      "name": "Hiya"
+    },
+    {
+      "ats": "ashby",
+      "slug": "iceye",
+      "name": "ICEYE"
+    },
+    {
+      "ats": "ashby",
+      "slug": "jupus",
+      "name": "Jupus"
+    },
+    {
+      "ats": "ashby",
+      "slug": "kepler-ai",
+      "name": "Kepler"
+    },
+    {
+      "ats": "ashby",
+      "slug": "kiloforge",
+      "name": "Kiloforge"
+    },
+    {
+      "ats": "ashby",
+      "slug": "kong",
+      "name": "Kong"
+    },
+    {
+      "ats": "ashby",
+      "slug": "krakentech",
+      "name": "Kraken Technologies"
+    },
+    {
+      "ats": "ashby",
+      "slug": "livekit",
+      "name": "LiveKit"
+    },
+    {
+      "ats": "ashby",
+      "slug": "maincode",
+      "name": "Maincode"
+    },
+    {
+      "ats": "ashby",
+      "slug": "menlo",
+      "name": "Menlo"
+    },
+    {
+      "ats": "ashby",
+      "slug": "middesk",
+      "name": "Middesk",
+      "fintech": true,
+      "sector": "Infrastructure"
+    },
+    {
+      "ats": "ashby",
+      "slug": "modal",
+      "name": "Modal"
+    },
+    {
+      "ats": "ashby",
+      "slug": "neo-tax",
+      "name": "Neo.Tax"
+    },
+    {
+      "ats": "ashby",
+      "slug": "norm-ai",
+      "name": "Norm Ai"
+    },
+    {
+      "ats": "ashby",
+      "slug": "odyssey",
+      "name": "Odyssey"
+    },
+    {
+      "ats": "ashby",
+      "slug": "onecrew",
+      "name": "OneCrew"
+    },
+    {
+      "ats": "ashby",
+      "slug": "oneleet",
+      "name": "Oneleet"
+    },
+    {
+      "ats": "ashby",
+      "slug": "opsmill",
+      "name": "OpsMill"
+    },
+    {
+      "ats": "ashby",
+      "slug": "oscilar",
+      "name": "Oscilar",
+      "fintech": true,
+      "sector": "Infrastructure"
+    },
+    {
+      "ats": "ashby",
+      "slug": "permitflow",
+      "name": "PermitFlow"
+    },
+    {
+      "ats": "ashby",
+      "slug": "prior-labs",
+      "name": "Prior Labs"
+    },
+    {
+      "ats": "ashby",
+      "slug": "productgenius",
+      "name": "Product Genius"
+    },
+    {
+      "ats": "ashby",
+      "slug": "prompt",
+      "name": "Prompt"
+    },
+    {
+      "ats": "ashby",
+      "slug": "proxima-fusion",
+      "name": "Proxima Fusion"
+    },
+    {
+      "ats": "ashby",
+      "slug": "radical-numerics",
+      "name": "Radical Numerics"
+    },
+    {
+      "ats": "ashby",
+      "slug": "rebar",
+      "name": "Rebar"
+    },
+    {
+      "ats": "ashby",
+      "slug": "reducto",
+      "name": "Reducto"
+    },
+    {
+      "ats": "ashby",
+      "slug": "reframesystems",
+      "name": "Reframe Systems"
+    },
+    {
+      "ats": "ashby",
+      "slug": "rho",
+      "name": "Rho",
+      "fintech": true,
+      "sector": "Neobank"
+    },
+    {
+      "ats": "ashby",
+      "slug": "runway-ml",
+      "name": "Runway"
+    },
+    {
+      "ats": "ashby",
+      "slug": "salesjack",
+      "name": "Salesjack"
+    },
+    {
+      "ats": "ashby",
+      "slug": "sentilink",
+      "name": "SentiLink",
+      "fintech": true,
+      "sector": "Infrastructure"
+    },
+    {
+      "ats": "ashby",
+      "slug": "sheerhealth",
+      "name": "Sheer Health"
+    },
+    {
+      "ats": "ashby",
+      "slug": "shepherd",
+      "name": "Shepherd",
+      "fintech": true,
+      "sector": "Insurtech"
+    },
+    {
+      "ats": "ashby",
+      "slug": "smarkets",
+      "name": "Smarkets"
+    },
+    {
+      "ats": "ashby",
+      "slug": "somana.tech",
+      "name": "Somana"
+    },
+    {
+      "ats": "ashby",
+      "slug": "spruceid",
+      "name": "SpruceID"
+    },
+    {
+      "ats": "ashby",
+      "slug": "stream",
+      "name": "Stream"
+    },
+    {
+      "ats": "ashby",
+      "slug": "tetsuwan",
+      "name": "Tetsuwan"
+    },
+    {
+      "ats": "ashby",
+      "slug": "thundercompute",
+      "name": "Thunder Compute"
+    },
+    {
+      "ats": "ashby",
+      "slug": "tolmo",
+      "name": "Tolmo"
+    },
+    {
+      "ats": "ashby",
+      "slug": "tracelabs",
+      "name": "Trace Labs"
+    },
+    {
+      "ats": "ashby",
+      "slug": "turquoise-health",
+      "name": "Turquoise Health"
+    },
+    {
+      "ats": "ashby",
+      "slug": "voltai.careers",
+      "name": "Voltai"
+    },
+    {
+      "ats": "ashby",
+      "slug": "wirescreen",
+      "name": "WireScreen"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "brightcoreenergy",
+      "name": "Brightcore Energy"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "canopyworks",
+      "name": "Canopy"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "coast",
+      "name": "Coast",
+      "fintech": true,
+      "sector": "Cards"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "controlplane",
+      "name": "Control Plane"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "finnapp",
+      "name": "FINN",
+      "fintech": true,
+      "sector": "Lending"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "givedirectly",
+      "name": "GiveDirectly"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "grafanalabs",
+      "name": "Grafana Labs"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "ionq",
+      "name": "IonQ"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "justworks",
+      "name": "Justworks",
+      "fintech": true,
+      "sector": "Payroll"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "k2spacecorporation",
+      "name": "K2 Space"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "kinelo",
+      "name": "Kinelo"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "manifest",
+      "name": "Manifest"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "mattermost",
+      "name": "Mattermost"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "mozilla",
+      "name": "Mozilla"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "novacredit",
+      "name": "Nova Credit",
+      "fintech": true,
+      "sector": "Infrastructure"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "obsidiansecurity",
+      "name": "Obsidian Security"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "odinlabs",
+      "name": "Odin"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "oklo",
+      "name": "Oklo"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "piramidalinc",
+      "name": "Piramidal"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "planetscale",
+      "name": "PlanetScale"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "prolific",
+      "name": "Prolific"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "relativity",
+      "name": "Relativity"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "spacex",
+      "name": "SpaceX"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "thealleninstitute",
+      "name": "Allen Institute"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "vestwell",
+      "name": "Vestwell",
+      "fintech": true,
+      "sector": "Investing"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "weave",
+      "name": "Weave"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "wikimedia",
+      "name": "Wikimedia"
+    },
+    {
+      "ats": "lever",
+      "slug": "UpMetrics",
+      "name": "UpMetrics"
+    },
+    {
+      "ats": "lever",
+      "slug": "apolloresearch",
+      "name": "Apollo Research"
+    },
+    {
+      "ats": "lever",
+      "slug": "aquabyte",
+      "name": "Aquabyte"
+    },
+    {
+      "ats": "lever",
+      "slug": "articulate",
+      "name": "Articulate"
+    },
+    {
+      "ats": "lever",
+      "slug": "atomcomputing",
+      "name": "Atom Computing"
+    },
+    {
+      "ats": "lever",
+      "slug": "auw",
+      "name": "United Risk",
+      "fintech": true,
+      "sector": "Insurtech"
+    },
+    {
+      "ats": "lever",
+      "slug": "curai",
+      "name": "Curai"
+    },
+    {
+      "ats": "lever",
+      "slug": "distru",
+      "name": "Distru"
+    },
+    {
+      "ats": "lever",
+      "slug": "findigs",
+      "name": "Findigs"
+    },
+    {
+      "ats": "lever",
+      "slug": "getduranta",
+      "name": "Duranta"
+    },
+    {
+      "ats": "lever",
+      "slug": "loftorbital",
+      "name": "Loft Orbital"
+    },
+    {
+      "ats": "lever",
+      "slug": "rai",
+      "name": "RAI Institute"
+    },
+    {
+      "ats": "lever",
+      "slug": "ridezum",
+      "name": "Zum"
+    },
+    {
+      "ats": "lever",
+      "slug": "ro",
+      "name": "Ro"
+    },
+    {
+      "ats": "workable",
+      "slug": "akeno",
+      "name": "Akeno"
+    },
+    {
+      "ats": "workable",
+      "slug": "atria-health",
+      "name": "Atria Health"
+    },
+    {
+      "ats": "workable",
+      "slug": "justpark",
+      "name": "JustPark"
+    },
+    {
+      "ats": "workable",
+      "slug": "longshot-systems-ltd",
+      "name": "Longshot Systems"
+    },
+    {
+      "ats": "workable",
+      "slug": "modash",
+      "name": "Modash"
+    },
+    {
+      "ats": "workable",
+      "slug": "portswigger",
+      "name": "Portswigger"
+    },
+    {
+      "ats": "workable",
+      "slug": "seeq",
+      "name": "Seeq"
+    },
+    {
+      "ats": "workable",
+      "slug": "valis-insights-1",
+      "name": "VALIS"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "zscaler",
+      "name": "Zscaler"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "purestorage",
+      "name": "Pure Storage"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "databricks",
+      "name": "Databricks"
+    },
+    {
+      "ats": "ashby",
+      "slug": "sarvam",
+      "name": "Sarvam AI"
+    },
+    {
+      "ats": "lever",
+      "slug": "hevodata",
+      "name": "Hevo Data"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "zenoti",
+      "name": "Zenoti"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "nice",
+      "name": "NICE"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "flix",
+      "name": "Flix"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "fivetran",
+      "name": "Fivetran"
+    },
+    {
+      "ats": "ashby",
+      "slug": "surveymonkey",
+      "name": "SurveyMonkey"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "five9",
+      "name": "Five9"
+    },
+    {
+      "ats": "ashby",
+      "slug": "oaknorth",
+      "name": "OakNorth",
+      "fintech": true,
+      "sector": "Bank"
+    },
+    {
+      "ats": "ashby",
+      "slug": "snowflake",
+      "name": "Snowflake"
+    },
+    {
+      "ats": "ashby",
+      "slug": "sophos",
+      "name": "Sophos"
+    },
+    {
+      "ats": "lever",
+      "slug": "levelai",
+      "name": "Level AI"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "netskope",
+      "name": "Netskope"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "gleanwork",
+      "name": "Glean"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "zoominfo",
+      "name": "ZoomInfo"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "roblox",
+      "name": "Roblox"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "toast",
+      "name": "Toast"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "bitwarden",
+      "name": "Bitwarden"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "zocdoc",
+      "name": "Zocdoc"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "cognite",
+      "name": "Cognite"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "graphcore",
+      "name": "Graphcore"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "6sense",
+      "name": "6sense"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "glance",
+      "name": "Glance"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "jfrog",
+      "name": "JFrog"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "commvault",
+      "name": "Commvault"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "airbnb",
+      "name": "Airbnb"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "newrelic",
+      "name": "New Relic"
+    },
+    {
+      "ats": "ashby",
+      "slug": "vultr",
+      "name": "Vultr"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "contentstack",
+      "name": "Contentstack"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "vonage",
+      "name": "Vonage"
+    },
+    {
+      "ats": "ashby",
+      "slug": "harvey",
+      "name": "Harvey"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "singlestore",
+      "name": "SingleStore"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "togetherai",
+      "name": "Together AI"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "showpad",
+      "name": "Showpad"
+    },
+    {
+      "ats": "ashby",
+      "slug": "anyscale",
+      "name": "Anyscale"
+    },
+    {
+      "ats": "ashby",
+      "slug": "cerebras",
+      "name": "Cerebras"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "yugabyte",
+      "name": "Yugabyte"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "neo4j",
+      "name": "Neo4j"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "starburst",
+      "name": "Starburst"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "launchdarkly",
+      "name": "LaunchDarkly"
+    },
+    {
+      "ats": "ashby",
+      "slug": "cognition",
+      "name": "Cognition"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "coursera",
+      "name": "Coursera"
+    },
+    {
+      "ats": "ashby",
+      "slug": "gainsight",
+      "name": "Gainsight"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "chainguard",
+      "name": "Chainguard"
+    },
+    {
+      "ats": "ashby",
+      "slug": "redis",
+      "name": "Redis"
+    },
+    {
+      "ats": "lever",
+      "slug": "pocketfm",
+      "name": "Pocket FM"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "pingidentity",
+      "name": "Ping Identity"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "salesloft",
+      "name": "Salesloft"
+    },
+    {
+      "ats": "ashby",
+      "slug": "demandbase",
+      "name": "Demandbase"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "cresta",
+      "name": "Cresta"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "labelbox",
+      "name": "Labelbox"
+    },
+    {
+      "ats": "ashby",
+      "slug": "writer",
+      "name": "Writer"
+    },
+    {
+      "ats": "ashby",
+      "slug": "mindbody",
+      "name": "Mindbody"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "orcasecurity",
+      "name": "Orca Security"
+    },
+    {
+      "ats": "lever",
+      "slug": "sonatype",
+      "name": "Sonatype"
+    },
+    {
+      "ats": "lever",
+      "slug": "jobandtalent",
+      "name": "Jobandtalent"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "paypay",
+      "name": "PayPay"
+    },
+    {
+      "ats": "ashby",
+      "slug": "babbel",
+      "name": "Babbel"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "staffbase",
+      "name": "Staffbase"
+    },
+    {
+      "ats": "ashby",
+      "slug": "parloa",
+      "name": "Parloa"
+    },
+    {
+      "ats": "ashby",
+      "slug": "n8n",
+      "name": "N8n"
+    },
+    {
+      "ats": "ashby",
+      "slug": "enpal",
+      "name": "Enpal"
+    },
+    {
+      "ats": "ashby",
+      "slug": "bynder",
+      "name": "Bynder"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "qualtrics",
+      "name": "Qualtrics"
+    },
+    {
+      "ats": "ashby",
+      "slug": "procurify",
+      "name": "Procurify"
+    },
+    {
+      "ats": "ashby",
+      "slug": "visier",
+      "name": "Visier"
+    },
+    {
+      "ats": "ashby",
+      "slug": "neofinancial",
+      "name": "Neo Financial",
+      "fintech": true,
+      "sector": "Neobank"
+    },
+    {
+      "ats": "ashby",
+      "slug": "koho",
+      "name": "Koho",
+      "fintech": true,
+      "sector": "Neobank"
+    },
+    {
+      "ats": "lever",
+      "slug": "plooto",
+      "name": "Plooto",
+      "fintech": true,
+      "sector": "Payments"
+    },
+    {
+      "ats": "ashby",
+      "slug": "xero",
+      "name": "Xero"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "dropbox",
+      "name": "Dropbox"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "instacart",
+      "name": "Instacart"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "fastly",
+      "name": "Fastly"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "pagerduty",
+      "name": "PagerDuty"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "squarespace",
+      "name": "Squarespace"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "cockroachlabs",
+      "name": "Cockroach Labs"
+    },
+    {
+      "ats": "ashby",
+      "slug": "airbyte",
+      "name": "Airbyte"
+    },
+    {
+      "ats": "ashby",
+      "slug": "hightouch",
+      "name": "Hightouch"
+    },
+    {
+      "ats": "ashby",
+      "slug": "render",
+      "name": "Render"
+    },
+    {
+      "ats": "ashby",
+      "slug": "sanity",
+      "name": "Sanity"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "descript",
+      "name": "Descript"
+    },
+    {
+      "ats": "ashby",
+      "slug": "fullstory",
+      "name": "FullStory"
+    },
+    {
+      "ats": "lever",
+      "slug": "logrocket",
+      "name": "LogRocket"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "honeycomb",
+      "name": "Honeycomb"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "pubnub",
+      "name": "PubNub"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "customerio",
+      "name": "Customer.io"
+    },
+    {
+      "ats": "ashby",
+      "slug": "helpscout",
+      "name": "Help Scout"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "ujet",
+      "name": "Ujet"
+    },
+    {
+      "ats": "ashby",
+      "slug": "sierra",
+      "name": "Sierra"
+    },
+    {
+      "ats": "ashby",
+      "slug": "decagon",
+      "name": "Decagon"
+    },
+    {
+      "ats": "ashby",
+      "slug": "lovable",
+      "name": "Lovable"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "snorkelai",
+      "name": "Snorkel AI"
+    },
+    {
+      "ats": "ashby",
+      "slug": "pinecone",
+      "name": "Pinecone"
+    },
+    {
+      "ats": "ashby",
+      "slug": "weaviate",
+      "name": "Weaviate"
+    },
+    {
+      "ats": "ashby",
+      "slug": "langchain",
+      "name": "LangChain"
+    },
+    {
+      "ats": "ashby",
+      "slug": "llamaindex",
+      "name": "LlamaIndex"
+    },
+    {
+      "ats": "ashby",
+      "slug": "lambda",
+      "name": "Lambda"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "coreweave",
+      "name": "CoreWeave"
+    },
+    {
+      "ats": "ashby",
+      "slug": "crusoe",
+      "name": "Crusoe"
+    },
+    {
+      "ats": "ashby",
+      "slug": "midjourney",
+      "name": "Midjourney"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "stabilityai",
+      "name": "Stability AI"
+    },
+    {
+      "ats": "ashby",
+      "slug": "notable",
+      "name": "Notable"
+    },
+    {
+      "ats": "ashby",
+      "slug": "abridge",
+      "name": "Abridge"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "flatironhealth",
+      "name": "Flatiron Health"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "oscar",
+      "name": "Oscar Health"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "calm",
+      "name": "Calm"
+    },
+    {
+      "ats": "ashby",
+      "slug": "strava",
+      "name": "Strava"
+    },
+    {
+      "ats": "ashby",
+      "slug": "whoop",
+      "name": "Whoop"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "oura",
+      "name": "Oura"
+    },
+    {
+      "ats": "ashby",
+      "slug": "fundingcircle",
+      "name": "Funding Circle",
+      "fintech": true,
+      "sector": "Lending"
+    },
+    {
+      "ats": "ashby",
+      "slug": "zilch",
+      "name": "Zilch",
+      "fintech": true,
+      "sector": "BNPL"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "lattice",
+      "name": "Lattice"
+    },
+    {
+      "ats": "ashby",
+      "slug": "ashby",
+      "name": "Ashby"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "udacity",
+      "name": "Udacity"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "khanacademy",
+      "name": "Khan Academy"
+    },
+    {
+      "ats": "lever",
+      "slug": "brilliant",
+      "name": "Brilliant"
+    },
+    {
+      "ats": "ashby",
+      "slug": "preply",
+      "name": "Preply"
+    },
+    {
+      "ats": "ashby",
+      "slug": "supercell",
+      "name": "Supercell"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "sigmacomputing",
+      "name": "Sigma Computing"
+    },
+    {
+      "ats": "ashby",
+      "slug": "hex",
+      "name": "Hex"
+    },
+    {
+      "ats": "lever",
+      "slug": "metabase",
+      "name": "Metabase"
+    },
+    {
+      "ats": "ashby",
+      "slug": "sisense",
+      "name": "Sisense"
+    },
+    {
+      "ats": "ashby",
+      "slug": "clerk",
+      "name": "Clerk"
+    },
+    {
+      "ats": "ashby",
+      "slug": "workos",
+      "name": "WorkOS"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "descope",
+      "name": "Descope"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "lastpass",
+      "name": "LastPass"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "tailscale",
+      "name": "Tailscale"
+    },
+    {
+      "ats": "ashby",
+      "slug": "vanta",
+      "name": "Vanta"
+    },
+    {
+      "ats": "ashby",
+      "slug": "drata",
+      "name": "Drata"
+    },
+    {
+      "ats": "ashby",
+      "slug": "secureframe",
+      "name": "Secureframe"
+    },
+    {
+      "ats": "ashby",
+      "slug": "inngest",
+      "name": "Inngest"
+    },
+    {
+      "ats": "ashby",
+      "slug": "triggerdev",
+      "name": "Trigger.dev"
+    },
+    {
+      "ats": "ashby",
+      "slug": "resend",
+      "name": "Resend"
+    },
+    {
+      "ats": "ashby",
+      "slug": "gitbook",
+      "name": "Gitbook"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "circleci",
+      "name": "CircleCI"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "cortex",
+      "name": "Cortex"
+    },
+    {
+      "ats": "ashby",
+      "slug": "opslevel",
+      "name": "OpsLevel"
+    },
+    {
+      "ats": "ashby",
+      "slug": "reaktor",
+      "name": "Reaktor"
+    },
+    {
+      "ats": "lever",
+      "slug": "musixmatch",
+      "name": "Musixmatch"
+    },
+    {
+      "ats": "lever",
+      "slug": "blablacar",
+      "name": "BlaBlaCar"
+    },
+    {
+      "ats": "lever",
+      "slug": "swile",
+      "name": "Swile"
+    },
+    {
+      "ats": "lever",
+      "slug": "pigment",
+      "name": "Pigment"
+    },
+    {
+      "ats": "ashby",
+      "slug": "photoroom",
+      "name": "Photoroom"
+    },
+    {
+      "ats": "ashby",
+      "slug": "poolside",
+      "name": "Poolside"
+    },
+    {
+      "ats": "ashby",
+      "slug": "hcompany",
+      "name": "H Company"
+    },
+    {
+      "ats": "ashby",
+      "slug": "dust",
+      "name": "Dust"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "shifttechnology",
+      "name": "Shift Technology"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "bitmovin",
+      "name": "Bitmovin"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "gostudent",
+      "name": "GoStudent"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "refurbed",
+      "name": "Refurbed"
+    },
+    {
+      "ats": "ashby",
+      "slug": "improbable",
+      "name": "Improbable"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "form3",
+      "name": "Form3",
+      "fintech": true,
+      "sector": "Payments"
+    },
+    {
+      "ats": "ashby",
+      "slug": "marshmallow",
+      "name": "Marshmallow",
+      "fintech": true,
+      "sector": "Insurtech"
+    },
+    {
+      "ats": "ashby",
+      "slug": "beamery",
+      "name": "Beamery"
+    },
+    {
+      "ats": "ashby",
+      "slug": "multiverse",
+      "name": "Multiverse"
+    },
+    {
+      "ats": "ashby",
+      "slug": "kaluza",
+      "name": "Kaluza"
+    },
+    {
+      "ats": "ashby",
+      "slug": "zego",
+      "name": "Zego",
+      "fintech": true,
+      "sector": "Insurtech"
+    },
+    {
+      "ats": "ashby",
+      "slug": "tractable",
+      "name": "Tractable"
+    },
+    {
+      "ats": "ashby",
+      "slug": "quantexa",
+      "name": "Quantexa"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "trivago",
+      "name": "Trivago"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "helsing",
+      "name": "Helsing"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "tripadvisor",
+      "name": "Tripadvisor"
+    },
+    {
+      "ats": "lever",
+      "slug": "wattpad",
+      "name": "Wattpad"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "octopusdeploy",
+      "name": "Octopus Deploy"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "lyft",
+      "name": "Lyft"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "workato",
+      "name": "Workato"
+    },
+    {
+      "ats": "lever",
+      "slug": "cloudinary",
+      "name": "Cloudinary"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "bandwidth",
+      "name": "Bandwidth"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "sendbird",
+      "name": "Sendbird"
+    },
+    {
+      "ats": "lever",
+      "slug": "activecampaign",
+      "name": "ActiveCampaign"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "peloton",
+      "name": "Peloton"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "greenhouse",
+      "name": "Greenhouse"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "epicgames",
+      "name": "Epic Games"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "dashlane",
+      "name": "Dashlane"
+    },
+    {
+      "ats": "ashby",
+      "slug": "mintlify",
+      "name": "Mintlify"
+    },
+    {
+      "ats": "ashby",
+      "slug": "speakeasy",
+      "name": "Speakeasy"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "relex",
+      "name": "Relex"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "cabify",
+      "name": "Cabify"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "wallapop",
+      "name": "Wallapop"
+    },
+    {
+      "ats": "lever",
+      "slug": "vestiairecollective",
+      "name": "Vestiaire Collective"
+    },
+    {
+      "ats": "lever",
+      "slug": "veepee",
+      "name": "Veepee"
+    },
+    {
+      "ats": "lever",
+      "slug": "scaleway",
+      "name": "Scaleway"
+    },
+    {
+      "ats": "lever",
+      "slug": "farfetch",
+      "name": "Farfetch"
+    },
+    {
+      "ats": "lever",
+      "slug": "moonpig",
+      "name": "Moonpig"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "complyadvantage",
+      "name": "ComplyAdvantage",
+      "fintech": true,
+      "sector": "Infrastructure"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "sigmoid",
+      "name": "Sigmoid"
+    },
+    {
+      "ats": "lever",
+      "slug": "dozee",
+      "name": "Dozee"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "version1",
+      "name": "Version 1"
+    },
+    {
+      "ats": "ashby",
+      "slug": "ema",
+      "name": "Ema"
+    },
+    {
+      "ats": "ashby",
+      "slug": "plane",
+      "name": "Plane"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "nebius",
+      "name": "Nebius"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "saucelabs",
+      "name": "Sauce Labs"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "ixigo",
+      "name": "Ixigo"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "tripactions",
+      "name": "Navan"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "vegrow",
+      "name": "Vegrow"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "zuora",
+      "name": "Zuora"
+    },
+    {
+      "ats": "lever",
+      "slug": "netomi",
+      "name": "Netomi"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "abhibus",
+      "name": "Abhibus"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "samsara",
+      "name": "Samsara"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "yext",
+      "name": "Yext"
+    },
+    {
+      "ats": "lever",
+      "slug": "matillion",
+      "name": "Matillion"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "kraftonindia",
+      "name": "Krafton India"
+    },
+    {
+      "ats": "ashby",
+      "slug": "coderabbit",
+      "name": "CodeRabbit"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "wrike",
+      "name": "Wrike"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "fourkites",
+      "name": "FourKites"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "flexport",
+      "name": "Flexport"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "turing",
+      "name": "Turing"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "project44",
+      "name": "Project44"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "shipsy",
+      "name": "Shipsy"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "captainfresh",
+      "name": "Captain Fresh"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "minio",
+      "name": "MinIO"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "waymo",
+      "name": "Waymo"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "instahyre",
+      "name": "Instahyre"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "unacademy",
+      "name": "Unacademy"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "mirantis",
+      "name": "Mirantis"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "backblaze",
+      "name": "Backblaze"
+    },
+    {
+      "ats": "ashby",
+      "slug": "percona",
+      "name": "Percona"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "ebanx",
+      "name": "EBANX",
+      "fintech": true,
+      "sector": "Payments"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "startree",
+      "name": "StarTree"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "vernacularai",
+      "name": "Vernacular.ai"
+    },
+    {
+      "ats": "ashby",
+      "slug": "deepgram",
+      "name": "Deepgram"
+    },
+    {
+      "ats": "ashby",
+      "slug": "thoughtworks",
+      "name": "ThoughtWorks"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "cision",
+      "name": "Cision"
+    },
+    {
+      "ats": "ashby",
+      "slug": "gigaml",
+      "name": "Giga"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "brave",
+      "name": "Brave"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "celigo",
+      "name": "Celigo"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "freecharge",
+      "name": "Freecharge",
+      "fintech": true,
+      "sector": "Payments"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "nobroker",
+      "name": "NoBroker"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "statiq",
+      "name": "Statiq"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "interviewbit",
+      "name": "InterviewBit"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "koreai",
+      "name": "Kore.ai"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "cars24",
+      "name": "Cars24"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "whatfix",
+      "name": "Whatfix"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "upstox",
+      "name": "Upstox",
+      "fintech": true,
+      "sector": "Investing"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "lendingkart",
+      "name": "Lendingkart",
+      "fintech": true,
+      "sector": "Lending"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "turtlemint",
+      "name": "Turtlemint",
+      "fintech": true,
+      "sector": "Insurtech"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "newtonschool",
+      "name": "Newton School"
+    },
+    {
+      "ats": "ashby",
+      "slug": "skydio",
+      "name": "Skydio"
+    },
+    {
+      "ats": "ashby",
+      "slug": "wayve",
+      "name": "Wayve"
+    },
+    {
+      "ats": "ashby",
+      "slug": "baseten",
+      "name": "Baseten"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "clara",
+      "name": "Clara",
+      "fintech": true,
+      "sector": "Cards"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "gympass",
+      "name": "Wellhub"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "planetlabs",
+      "name": "Planet Labs"
+    },
+    {
+      "ats": "ashby",
+      "slug": "attio",
+      "name": "Attio"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "sproutsocial",
+      "name": "Sprout Social"
+    },
+    {
+      "ats": "ashby",
+      "slug": "lemlist",
+      "name": "Lemlist"
+    },
+    {
+      "ats": "ashby",
+      "slug": "substack",
+      "name": "Substack"
+    },
+    {
+      "ats": "ashby",
+      "slug": "astronomer",
+      "name": "Astronomer"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "later",
+      "name": "Later"
+    },
+    {
+      "ats": "ashby",
+      "slug": "pylon",
+      "name": "Pylon"
+    },
+    {
+      "ats": "ashby",
+      "slug": "addi",
+      "name": "Addi",
+      "fintech": true,
+      "sector": "BNPL"
+    },
+    {
+      "ats": "ashby",
+      "slug": "runpod",
+      "name": "RunPod"
+    },
+    {
+      "ats": "ashby",
+      "slug": "saronic",
+      "name": "Saronic"
+    },
+    {
+      "ats": "ashby",
+      "slug": "factory",
+      "name": "Factory AI"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "agilityrobotics",
+      "name": "Agility Robotics"
+    },
+    {
+      "ats": "ashby",
+      "slug": "lumaai",
+      "name": "Luma AI"
+    },
+    {
+      "ats": "ashby",
+      "slug": "mural",
+      "name": "Mural"
+    },
+    {
+      "ats": "ashby",
+      "slug": "patreon",
+      "name": "Patreon"
+    },
+    {
+      "ats": "ashby",
+      "slug": "unify",
+      "name": "Unify"
+    },
+    {
+      "ats": "ashby",
+      "slug": "leadbank",
+      "name": "Lead Bank",
+      "fintech": true,
+      "sector": "Bank"
+    },
+    {
+      "ats": "ashby",
+      "slug": "bounce",
+      "name": "Bounce"
+    },
+    {
+      "ats": "ashby",
+      "slug": "influxdata",
+      "name": "InfluxData"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "blacksky",
+      "name": "BlackSky"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "springboard",
+      "name": "Springboard"
+    },
+    {
+      "ats": "ashby",
+      "slug": "suno",
+      "name": "Suno"
+    },
+    {
+      "ats": "lever",
+      "slug": "okendo",
+      "name": "Okendo"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "narvar",
+      "name": "Narvar"
+    },
+    {
+      "ats": "ashby",
+      "slug": "chromatic",
+      "name": "Chromatic"
+    },
+    {
+      "ats": "ashby",
+      "slug": "lottie",
+      "name": "Lottie"
+    },
+    {
+      "ats": "ashby",
+      "slug": "tigerdata",
+      "name": "TigerData"
+    },
+    {
+      "ats": "ashby",
+      "slug": "materialize",
+      "name": "Materialize"
+    },
+    {
+      "ats": "ashby",
+      "slug": "prefect",
+      "name": "Prefect"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "formlabs",
+      "name": "Formlabs"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "emplifi",
+      "name": "Emplifi"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "youcom",
+      "name": "You.com"
+    },
+    {
+      "ats": "ashby",
+      "slug": "plain",
+      "name": "Plain"
+    },
+    {
+      "ats": "ashby",
+      "slug": "expensify",
+      "name": "Expensify"
+    },
+    {
+      "ats": "ashby",
+      "slug": "chilipiper",
+      "name": "Chili Piper"
+    },
+    {
+      "ats": "ashby",
+      "slug": "kestra",
+      "name": "Kestra"
+    },
+    {
+      "ats": "ashby",
+      "slug": "flutterflow",
+      "name": "FlutterFlow"
+    },
+    {
+      "ats": "ashby",
+      "slug": "warp",
+      "name": "Warp"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "pendo",
+      "name": "Pendo"
+    },
+    {
+      "ats": "ashby",
+      "slug": "greptile",
+      "name": "Greptile"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "brandwatch",
+      "name": "Brandwatch"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "aftership",
+      "name": "AfterShip"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "highnote",
+      "name": "Highnote",
+      "fintech": true,
+      "sector": "Cards"
+    },
+    {
+      "ats": "ashby",
+      "slug": "reka",
+      "name": "Reka"
+    },
+    {
+      "ats": "lever",
+      "slug": "loopreturns",
+      "name": "Loop Returns"
+    },
+    {
+      "ats": "lever",
+      "slug": "teller",
+      "name": "Teller",
+      "fintech": true,
+      "sector": "Infrastructure"
+    },
+    {
+      "ats": "ashby",
+      "slug": "stigg",
+      "name": "Stigg"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "knock",
+      "name": "Knock"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "imply",
+      "name": "Imply"
+    },
+    {
+      "ats": "ashby",
+      "slug": "stacker",
+      "name": "Stacker"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "optimaldynamics",
+      "name": "Optimal Dynamics"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "smartrecruiters",
+      "name": "SmartRecruiters"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "apptronik",
+      "name": "Apptronik"
+    },
+    {
+      "ats": "lever",
+      "slug": "velo3d",
+      "name": "Velo3D"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "paystand",
+      "name": "Paystand",
+      "fintech": true,
+      "sector": "Payments"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "assemblyai",
+      "name": "AssemblyAI"
+    },
+    {
+      "ats": "ashby",
+      "slug": "gamma",
+      "name": "Gamma"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "otterai",
+      "name": "Otter.ai"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "fastspring",
+      "name": "FastSpring",
+      "fintech": true,
+      "sector": "Payments"
+    },
+    {
+      "ats": "lever",
+      "slug": "thunkable",
+      "name": "Thunkable"
+    },
+    {
+      "ats": "ashby",
+      "slug": "andela",
+      "name": "Andela"
+    },
+    {
+      "ats": "ashby",
+      "slug": "appcues",
+      "name": "Appcues"
+    },
+    {
+      "ats": "ashby",
+      "slug": "unit",
+      "name": "Unit",
+      "fintech": true,
+      "sector": "Infrastructure"
+    },
+    {
+      "ats": "ashby",
+      "slug": "synctera",
+      "name": "Synctera",
+      "fintech": true,
+      "sector": "Infrastructure"
+    },
+    {
+      "ats": "ashby",
+      "slug": "belvo",
+      "name": "Belvo",
+      "fintech": true,
+      "sector": "Infrastructure"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "rocketlab",
+      "name": "Rocket Lab"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "lucidmotors",
+      "name": "Lucid Motors"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "coolblue",
+      "name": "Coolblue"
+    },
+    {
+      "ats": "lever",
+      "slug": "palantir",
+      "name": "Palantir"
+    },
+    {
+      "ats": "lever",
+      "slug": "zoox",
+      "name": "Zoox"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "stone",
+      "name": "Stone",
+      "fintech": true,
+      "sector": "Payments"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "divergent",
+      "name": "Divergent"
+    },
+    {
+      "ats": "ashby",
+      "slug": "1x",
+      "name": "1X Technologies"
+    },
+    {
+      "ats": "ashby",
+      "slug": "rogo",
+      "name": "Rogo"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "figureai",
+      "name": "Figure AI"
+    },
+    {
+      "ats": "lever",
+      "slug": "despegar",
+      "name": "Despegar"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "uberfreight",
+      "name": "Uber Freight"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "nuro",
+      "name": "Nuro"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "quintoandar",
+      "name": "QuintoAndar"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "epirus",
+      "name": "Epirus"
+    },
+    {
+      "ats": "ashby",
+      "slug": "physicalintelligence",
+      "name": "Physical Intelligence"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "optimizely",
+      "name": "Optimizely"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "seek",
+      "name": "Seek"
+    },
+    {
+      "ats": "lever",
+      "slug": "walkme",
+      "name": "WalkMe"
+    },
+    {
+      "ats": "lever",
+      "slug": "angellist",
+      "name": "Wellfound"
+    },
+    {
+      "ats": "lever",
+      "slug": "toptal",
+      "name": "Toptal"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "spire",
+      "name": "Spire"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "lucidsoftware",
+      "name": "Lucid Software"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "judobank",
+      "name": "Judo Bank",
+      "fintech": true,
+      "sector": "Bank"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "capellaspace",
+      "name": "Capella Space"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "yotpo",
+      "name": "Yotpo"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "wildlifestudios",
+      "name": "Wildlife Studios"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "make",
+      "name": "Make"
+    },
+    {
+      "ats": "lever",
+      "slug": "dexterity",
+      "name": "Dexterity"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "locusrobotics",
+      "name": "Locus Robotics"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "speechmatics",
+      "name": "Speechmatics"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "cognism",
+      "name": "Cognism"
+    },
+    {
+      "ats": "ashby",
+      "slug": "vastai",
+      "name": "Vast.ai"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "wasabi",
+      "name": "Wasabi"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "motive",
+      "name": "Motive"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "gousto",
+      "name": "Gousto"
+    },
+    {
+      "ats": "lever",
+      "slug": "vogo",
+      "name": "Vogo"
+    },
+    {
+      "ats": "ashby",
+      "slug": "fpl",
+      "name": "OneCard",
+      "fintech": true,
+      "sector": "Cards"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "markforged",
+      "name": "Markforged"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "zenefits",
+      "name": "Zenefits",
+      "fintech": true,
+      "sector": "Payroll"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "mabl",
+      "name": "Mabl"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "imbue",
+      "name": "Imbue"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "bigcommerce",
+      "name": "BigCommerce"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "treasuryprime",
+      "name": "Treasury Prime",
+      "fintech": true,
+      "sector": "Infrastructure"
+    },
+    {
+      "ats": "lever",
+      "slug": "kavak",
+      "name": "Kavak"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "omio",
+      "name": "Omio"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "picnic",
+      "name": "Picnic"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "rebelfoods",
+      "name": "Rebel Foods"
+    },
+    {
+      "ats": "ashby",
+      "slug": "bunny",
+      "name": "Bunny"
+    },
+    {
+      "ats": "ashby",
+      "slug": "recharge",
+      "name": "Recharge"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "judgeme",
+      "name": "Judge.me"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "westernunion",
+      "name": "Western Union",
+      "fintech": true,
+      "sector": "Remittance"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "hibob",
+      "name": "Hibob"
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "coderbyte",
+      "name": "Coderbyte"
+    },
+    {
+      "ats": "lever",
+      "slug": "eternal",
+      "name": "Eternal (Zomato)"
+    },
+    {
+      "ats": "workday",
+      "slug": "nvidia",
+      "host": "nvidia.wd5.myworkdayjobs.com",
+      "site": "NVIDIAExternalCareerSite",
+      "name": "Nvidia",
+      "careers": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite"
+    },
+    {
+      "ats": "workday",
+      "slug": "adobe",
+      "host": "adobe.wd5.myworkdayjobs.com",
+      "site": "external_experienced",
+      "name": "Adobe",
+      "careers": "https://adobe.wd5.myworkdayjobs.com/external_experienced"
+    },
+    {
+      "ats": "workday",
+      "slug": "salesforce",
+      "host": "salesforce.wd12.myworkdayjobs.com",
+      "site": "External_Career_Site",
+      "name": "Salesforce",
+      "careers": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site"
+    },
+    {
+      "ats": "workday",
+      "slug": "walmart",
+      "host": "walmart.wd504.myworkdayjobs.com",
+      "site": "WalmartExternal",
+      "name": "Walmart Global Tech",
+      "careers": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal"
+    },
+    {
+      "ats": "workday",
+      "slug": "target",
+      "host": "target.wd5.myworkdayjobs.com",
+      "site": "targetcareers",
+      "name": "Target",
+      "careers": "https://target.wd5.myworkdayjobs.com/targetcareers"
+    },
+    {
+      "ats": "workday",
+      "slug": "intel",
+      "host": "intel.wd1.myworkdayjobs.com",
+      "site": "External",
+      "name": "Intel",
+      "careers": "https://intel.wd1.myworkdayjobs.com/External"
+    },
+    {
+      "ats": "workday",
+      "slug": "cisco",
+      "host": "cisco.wd5.myworkdayjobs.com",
+      "site": "Cisco_Careers",
+      "name": "Cisco",
+      "careers": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers"
+    },
+    {
+      "ats": "workday",
+      "slug": "paypal",
+      "host": "paypal.wd1.myworkdayjobs.com",
+      "site": "jobs",
+      "name": "PayPal",
+      "fintech": true,
+      "sector": "Payments",
+      "careers": "https://paypal.wd1.myworkdayjobs.com/jobs"
+    },
+    {
+      "ats": "workday",
+      "slug": "visa",
+      "host": "visa.wd5.myworkdayjobs.com",
+      "site": "Visa",
+      "name": "Visa",
+      "fintech": true,
+      "sector": "Cards",
+      "careers": "https://visa.wd5.myworkdayjobs.com/Visa"
+    },
+    {
+      "ats": "workday",
+      "slug": "mastercard",
+      "host": "mastercard.wd1.myworkdayjobs.com",
+      "site": "CorporateCareers",
+      "name": "Mastercard",
+      "fintech": true,
+      "sector": "Cards",
+      "careers": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers"
+    },
+    {
+      "ats": "workday",
+      "slug": "micron",
+      "host": "micron.wd1.myworkdayjobs.com",
+      "site": "External",
+      "name": "Micron",
+      "careers": "https://micron.wd1.myworkdayjobs.com/External"
+    },
+    {
+      "ats": "workday",
+      "slug": "broadcom",
+      "host": "broadcom.wd1.myworkdayjobs.com",
+      "site": "External_Career",
+      "name": "Broadcom",
+      "careers": "https://broadcom.wd1.myworkdayjobs.com/External_Career"
+    },
+    {
+      "ats": "workday",
+      "slug": "redhat",
+      "host": "redhat.wd5.myworkdayjobs.com",
+      "site": "Jobs",
+      "name": "Red Hat",
+      "careers": "https://redhat.wd5.myworkdayjobs.com/Jobs"
+    },
+    {
+      "ats": "workday",
+      "slug": "db",
+      "host": "db.wd3.myworkdayjobs.com",
+      "site": "DBWebsite",
+      "name": "Deutsche Bank",
+      "fintech": true,
+      "sector": "Bank",
+      "careers": "https://db.wd3.myworkdayjobs.com/DBWebsite"
+    },
+    {
+      "ats": "workday",
+      "slug": "barclays",
+      "host": "barclays.wd3.myworkdayjobs.com",
+      "site": "External_Career_Site_Barclays",
+      "name": "Barclays",
+      "fintech": true,
+      "sector": "Bank",
+      "careers": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays"
+    },
+    {
+      "ats": "workday",
+      "slug": "blackrock",
+      "host": "blackrock.wd1.myworkdayjobs.com",
+      "site": "BlackRock_Professional",
+      "name": "BlackRock",
+      "fintech": true,
+      "sector": "Investing",
+      "careers": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional"
+    },
+    {
+      "ats": "workday",
+      "slug": "thomsonreuters",
+      "host": "thomsonreuters.wd5.myworkdayjobs.com",
+      "site": "External_Career_Site",
+      "name": "Thomson Reuters",
+      "careers": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site"
+    },
+    {
+      "ats": "workday",
+      "slug": "wf",
+      "host": "wf.wd1.myworkdayjobs.com",
+      "site": "WellsFargoJobs",
+      "name": "Wells Fargo",
+      "fintech": true,
+      "sector": "Bank",
+      "careers": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs"
+    },
+    {
+      "ats": "workday",
+      "slug": "ms",
+      "host": "ms.wd5.myworkdayjobs.com",
+      "site": "External",
+      "name": "Morgan Stanley",
+      "fintech": true,
+      "sector": "Bank",
+      "careers": "https://ms.wd5.myworkdayjobs.com/External"
+    },
+    {
+      "ats": "workday",
+      "slug": "fmr",
+      "host": "fmr.wd1.myworkdayjobs.com",
+      "site": "FidelityCareers",
+      "name": "Fidelity Investments",
+      "fintech": true,
+      "sector": "Investing",
+      "careers": "https://fmr.wd1.myworkdayjobs.com/FidelityCareers"
+    },
+    {
+      "ats": "workday",
+      "slug": "fil",
+      "host": "fil.wd3.myworkdayjobs.com",
+      "site": "001",
+      "name": "Fidelity International",
+      "fintech": true,
+      "sector": "Investing",
+      "careers": "https://fil.wd3.myworkdayjobs.com/001"
+    },
+    {
+      "ats": "workday",
+      "slug": "hp",
+      "host": "hp.wd5.myworkdayjobs.com",
+      "site": "ExternalCareerSite",
+      "name": "HP",
+      "careers": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite"
+    },
+    {
+      "ats": "workday",
+      "slug": "hpe",
+      "host": "hpe.wd5.myworkdayjobs.com",
+      "site": "Jobsathpe",
+      "name": "HPE",
+      "careers": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe"
+    },
+    {
+      "ats": "workday",
+      "slug": "sec",
+      "host": "sec.wd3.myworkdayjobs.com",
+      "site": "Samsung_Careers",
+      "name": "Samsung Electronics",
+      "careers": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers"
+    },
+    {
+      "ats": "workday",
+      "slug": "autodesk",
+      "host": "autodesk.wd1.myworkdayjobs.com",
+      "site": "Ext",
+      "name": "Autodesk",
+      "careers": "https://autodesk.wd1.myworkdayjobs.com/Ext"
+    },
+    {
+      "ats": "workday",
+      "slug": "workday",
+      "host": "workday.wd5.myworkdayjobs.com",
+      "site": "Workday",
+      "name": "Workday",
+      "careers": "https://workday.wd5.myworkdayjobs.com/Workday"
+    },
+    {
+      "ats": "workday",
+      "slug": "cadence",
+      "host": "cadence.wd1.myworkdayjobs.com",
+      "site": "External_Careers",
+      "name": "Cadence",
+      "careers": "https://cadence.wd1.myworkdayjobs.com/External_Careers"
+    },
+    {
+      "ats": "workday",
+      "slug": "analogdevices",
+      "host": "analogdevices.wd1.myworkdayjobs.com",
+      "site": "External",
+      "name": "Analog Devices",
+      "careers": "https://analogdevices.wd1.myworkdayjobs.com/External"
+    },
+    {
+      "ats": "workday",
+      "slug": "spgi",
+      "host": "spgi.wd5.myworkdayjobs.com",
+      "site": "SPGI_Careers",
+      "name": "S&P Global",
+      "fintech": true,
+      "sector": "Infrastructure",
+      "careers": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers"
+    },
+    {
+      "ats": "workday",
+      "slug": "philips",
+      "host": "philips.wd3.myworkdayjobs.com",
+      "site": "jobs-and-careers",
+      "name": "Philips",
+      "careers": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers"
+    },
+    {
+      "ats": "workday",
+      "slug": "shell",
+      "host": "shell.wd3.myworkdayjobs.com",
+      "site": "ShellCareers",
+      "name": "Shell",
+      "careers": "https://shell.wd3.myworkdayjobs.com/ShellCareers"
+    },
+    {
+      "ats": "workday",
+      "slug": "maersk",
+      "host": "maersk.wd3.myworkdayjobs.com",
+      "site": "Maersk_Careers",
+      "name": "Maersk",
+      "careers": "https://maersk.wd3.myworkdayjobs.com/Maersk_Careers"
+    },
+    {
+      "ats": "workday",
+      "slug": "lowes",
+      "host": "lowes.wd5.myworkdayjobs.com",
+      "site": "LWS_External_CS",
+      "name": "Lowe's",
+      "careers": "https://lowes.wd5.myworkdayjobs.com/LWS_External_CS"
+    },
+    {
+      "ats": "workday",
+      "slug": "sabre",
+      "host": "sabre.wd1.myworkdayjobs.com",
+      "site": "SabreJobs",
+      "name": "Sabre",
+      "careers": "https://sabre.wd1.myworkdayjobs.com/SabreJobs"
+    },
+    {
+      "ats": "workday",
+      "slug": "zoom",
+      "host": "zoom.wd5.myworkdayjobs.com",
+      "site": "Zoom",
+      "name": "Zoom",
+      "careers": "https://zoom.wd5.myworkdayjobs.com/Zoom"
+    },
+    {
+      "ats": "workday",
+      "slug": "crowdstrike",
+      "host": "crowdstrike.wd5.myworkdayjobs.com",
+      "site": "crowdstrikecareers",
+      "name": "CrowdStrike",
+      "careers": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers"
+    },
+    {
+      "ats": "workday",
+      "slug": "equinix",
+      "host": "equinix.wd1.myworkdayjobs.com",
+      "site": "External",
+      "name": "Equinix",
+      "careers": "https://equinix.wd1.myworkdayjobs.com/External"
+    },
+    {
+      "ats": "workday",
+      "slug": "disney",
+      "host": "disney.wd5.myworkdayjobs.com",
+      "site": "disneycareer",
+      "name": "Disney",
+      "careers": "https://disney.wd5.myworkdayjobs.com/disneycareer"
+    },
+    {
+      "ats": "workday",
+      "slug": "warnerbros",
+      "host": "warnerbros.wd5.myworkdayjobs.com",
+      "site": "global",
+      "name": "Warner Bros. Discovery",
+      "careers": "https://warnerbros.wd5.myworkdayjobs.com/global"
+    },
+    {
+      "ats": "workday",
+      "slug": "sonyglobal",
+      "host": "sonyglobal.wd1.myworkdayjobs.com",
+      "site": "SonyGlobalCareers",
+      "name": "Sony",
+      "careers": "https://sonyglobal.wd1.myworkdayjobs.com/SonyGlobalCareers"
+    },
+    {
+      "ats": "workday",
+      "slug": "chewy",
+      "host": "chewy.wd5.myworkdayjobs.com",
+      "site": "External",
+      "name": "Chewy",
+      "careers": "https://chewy.wd5.myworkdayjobs.com/External"
+    },
+    {
+      "ats": "workday",
+      "slug": "boeing",
+      "host": "boeing.wd1.myworkdayjobs.com",
+      "site": "EXTERNAL_CAREERS",
+      "name": "Boeing",
+      "careers": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS"
+    },
+    {
+      "ats": "workday",
+      "slug": "medtronic",
+      "host": "medtronic.wd1.myworkdayjobs.com",
+      "site": "MedtronicCareers",
+      "name": "Medtronic",
+      "careers": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers"
+    },
+    {
+      "ats": "workday",
+      "slug": "athenahealth",
+      "host": "athenahealth.wd1.myworkdayjobs.com",
+      "site": "External",
+      "name": "Athenahealth",
+      "careers": "https://athenahealth.wd1.myworkdayjobs.com/External"
+    },
+    {
+      "ats": "workday",
+      "slug": "lseg",
+      "host": "lseg.wd3.myworkdayjobs.com",
+      "site": "Careers",
+      "name": "London Stock Exchange Group",
+      "fintech": true,
+      "sector": "Infrastructure",
+      "careers": "https://lseg.wd3.myworkdayjobs.com/Careers"
+    },
+    {
+      "ats": "workday",
+      "slug": "blackbaud",
+      "host": "blackbaud.wd1.myworkdayjobs.com",
+      "site": "ExternalCareers",
+      "name": "Blackbaud",
+      "careers": "https://blackbaud.wd1.myworkdayjobs.com/ExternalCareers"
+    },
+    {
+      "ats": "workday",
+      "slug": "guidewire",
+      "host": "guidewire.wd5.myworkdayjobs.com",
+      "site": "External",
+      "name": "Guidewire",
+      "fintech": true,
+      "sector": "Insurtech",
+      "careers": "https://guidewire.wd5.myworkdayjobs.com/External"
+    },
+    {
+      "ats": "workday",
+      "slug": "trimble",
+      "host": "trimble.wd1.myworkdayjobs.com",
+      "site": "TrimbleCareers",
+      "name": "Trimble",
+      "careers": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers"
+    },
+    {
+      "ats": "workday",
+      "slug": "ciena",
+      "host": "ciena.wd5.myworkdayjobs.com",
+      "site": "Careers",
+      "name": "Ciena",
+      "careers": "https://ciena.wd5.myworkdayjobs.com/Careers"
+    },
+    {
+      "ats": "workday",
+      "slug": "motorolasolutions",
+      "host": "motorolasolutions.wd5.myworkdayjobs.com",
+      "site": "Careers",
+      "name": "Motorola Solutions",
+      "careers": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers"
+    },
+    {
+      "ats": "workday",
+      "slug": "ouryahoo",
+      "host": "ouryahoo.wd5.myworkdayjobs.com",
+      "site": "careers",
+      "name": "Yahoo",
+      "careers": "https://ouryahoo.wd5.myworkdayjobs.com/careers"
+    },
+    {
+      "ats": "workday",
+      "slug": "expedia",
+      "host": "expedia.wd108.myworkdayjobs.com",
+      "site": "search",
+      "name": "Expedia",
+      "careers": "https://expedia.wd108.myworkdayjobs.com/search"
+    },
+    {
+      "ats": "workday",
+      "slug": "fis",
+      "host": "fis.wd5.myworkdayjobs.com",
+      "site": "SearchJobs",
+      "name": "FIS",
+      "fintech": true,
+      "sector": "Payments",
+      "careers": "https://fis.wd5.myworkdayjobs.com/SearchJobs"
+    },
+    {
+      "ats": "workday",
+      "slug": "capitalone",
+      "host": "capitalone.wd12.myworkdayjobs.com",
+      "site": "Capital_One",
+      "name": "Capital One",
+      "fintech": true,
+      "sector": "Bank",
+      "careers": "https://capitalone.wd12.myworkdayjobs.com/Capital_One"
+    },
+    {
+      "ats": "workday",
+      "slug": "citi",
+      "host": "citi.wd5.myworkdayjobs.com",
+      "site": "2",
+      "name": "Citi",
+      "fintech": true,
+      "sector": "Bank",
+      "careers": "https://citi.wd5.myworkdayjobs.com/2"
+    },
+    {
+      "ats": "workday",
+      "slug": "broadridge",
+      "host": "broadridge.wd5.myworkdayjobs.com",
+      "site": "Careers",
+      "name": "Broadridge",
+      "fintech": true,
+      "sector": "Infrastructure",
+      "careers": "https://broadridge.wd5.myworkdayjobs.com/Careers"
+    },
+    {
+      "ats": "workday",
+      "slug": "statestreet",
+      "host": "statestreet.wd1.myworkdayjobs.com",
+      "site": "Global",
+      "name": "State Street",
+      "fintech": true,
+      "sector": "Bank",
+      "careers": "https://statestreet.wd1.myworkdayjobs.com/Global"
+    },
+    {
+      "ats": "workday",
+      "slug": "ntrs",
+      "host": "ntrs.wd1.myworkdayjobs.com",
+      "site": "northerntrust",
+      "name": "Northern Trust",
+      "fintech": true,
+      "sector": "Bank",
+      "careers": "https://ntrs.wd1.myworkdayjobs.com/northerntrust"
+    },
+    {
+      "ats": "workday",
+      "slug": "mmc",
+      "host": "mmc.wd1.myworkdayjobs.com",
+      "site": "MMC",
+      "name": "Marsh McLennan",
+      "careers": "https://mmc.wd1.myworkdayjobs.com/MMC"
+    },
+    {
+      "ats": "workday",
+      "slug": "equifax",
+      "host": "equifax.wd5.myworkdayjobs.com",
+      "site": "External",
+      "name": "Equifax",
+      "careers": "https://equifax.wd5.myworkdayjobs.com/External"
+    },
+    {
+      "ats": "workday",
+      "slug": "amat",
+      "host": "amat.wd1.myworkdayjobs.com",
+      "site": "External",
+      "name": "Applied Materials",
+      "careers": "https://amat.wd1.myworkdayjobs.com/External"
+    },
+    {
+      "ats": "workday",
+      "slug": "kla",
+      "host": "kla.wd1.myworkdayjobs.com",
+      "site": "Search",
+      "name": "KLA",
+      "careers": "https://kla.wd1.myworkdayjobs.com/Search"
+    },
+    {
+      "ats": "workday",
+      "slug": "jj",
+      "host": "jj.wd5.myworkdayjobs.com",
+      "site": "JJ",
+      "name": "Johnson & Johnson",
+      "careers": "https://jj.wd5.myworkdayjobs.com/JJ"
+    },
+    {
+      "ats": "workday",
+      "slug": "kyndryl",
+      "host": "kyndryl.wd5.myworkdayjobs.com",
+      "site": "KyndrylProfessionalCareers",
+      "name": "Kyndryl",
+      "careers": "https://kyndryl.wd5.myworkdayjobs.com/KyndrylProfessionalCareers"
+    },
+    {
+      "ats": "workday",
+      "slug": "generalmotors",
+      "host": "generalmotors.wd5.myworkdayjobs.com",
+      "site": "Careers_GM",
+      "name": "General Motors",
+      "careers": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM"
+    },
+    {
+      "ats": "eightfold",
+      "host": "apply.careers.microsoft.com",
+      "domain": "microsoft.com",
+      "slug": "frontend",
+      "location": "India",
+      "company": "Microsoft",
+      "name": "Microsoft (frontend, India)",
+      "careers": "https://apply.careers.microsoft.com/careers"
+    },
+    {
+      "ats": "eightfold",
+      "host": "apply.careers.microsoft.com",
+      "domain": "microsoft.com",
+      "slug": "full stack",
+      "location": "India",
+      "company": "Microsoft",
+      "name": "Microsoft (full stack, India)",
+      "careers": "https://apply.careers.microsoft.com/careers"
+    },
+    {
+      "ats": "eightfold",
+      "host": "apply.careers.microsoft.com",
+      "domain": "microsoft.com",
+      "slug": "software engineer",
+      "location": "India",
+      "company": "Microsoft",
+      "name": "Microsoft (software engineer, India)",
+      "careers": "https://apply.careers.microsoft.com/careers"
+    },
+    {
+      "ats": "eightfold",
+      "host": "apply.careers.microsoft.com",
+      "domain": "microsoft.com",
+      "slug": "software engineer",
+      "location": "Singapore",
+      "company": "Microsoft",
+      "name": "Microsoft (software engineer, Singapore)",
+      "careers": "https://apply.careers.microsoft.com/careers"
+    },
+    {
+      "ats": "eightfold",
+      "host": "apply.careers.microsoft.com",
+      "domain": "microsoft.com",
+      "slug": "software engineer",
+      "location": "United Kingdom",
+      "company": "Microsoft",
+      "name": "Microsoft (software engineer, United Kingdom)",
+      "careers": "https://apply.careers.microsoft.com/careers"
+    },
+    {
+      "ats": "eightfold",
+      "host": "apply.careers.microsoft.com",
+      "domain": "microsoft.com",
+      "slug": "software engineer",
+      "location": "United Arab Emirates",
+      "company": "Microsoft",
+      "name": "Microsoft (software engineer, United Arab Emirates)",
+      "careers": "https://apply.careers.microsoft.com/careers"
+    },
+    {
+      "ats": "eightfold",
+      "host": "apply.careers.microsoft.com",
+      "domain": "microsoft.com",
+      "slug": "software engineer",
+      "location": "Canada",
+      "company": "Microsoft",
+      "name": "Microsoft (software engineer, Canada)",
+      "careers": "https://apply.careers.microsoft.com/careers"
+    },
+    {
+      "ats": "eightfold",
+      "host": "apply.careers.microsoft.com",
+      "domain": "microsoft.com",
+      "slug": "software engineer",
+      "location": "Australia",
+      "company": "Microsoft",
+      "name": "Microsoft (software engineer, Australia)",
+      "careers": "https://apply.careers.microsoft.com/careers"
+    },
+    {
+      "ats": "eightfold",
+      "host": "nvidia.eightfold.ai",
+      "domain": "nvidia.com",
+      "slug": "frontend",
+      "location": "India",
+      "company": "NVIDIA",
+      "name": "NVIDIA (frontend, India)",
+      "careers": "https://nvidia.eightfold.ai/careers"
+    },
+    {
+      "ats": "eightfold",
+      "host": "nvidia.eightfold.ai",
+      "domain": "nvidia.com",
+      "slug": "full stack",
+      "location": "India",
+      "company": "NVIDIA",
+      "name": "NVIDIA (full stack, India)",
+      "careers": "https://nvidia.eightfold.ai/careers"
+    },
+    {
+      "ats": "eightfold",
+      "host": "nvidia.eightfold.ai",
+      "domain": "nvidia.com",
+      "slug": "software engineer",
+      "location": "India",
+      "company": "NVIDIA",
+      "name": "NVIDIA (software engineer, India)",
+      "careers": "https://nvidia.eightfold.ai/careers"
+    },
+    {
+      "ats": "eightfold",
+      "host": "paypal.eightfold.ai",
+      "domain": "paypal.com",
+      "slug": "frontend",
+      "location": "India",
+      "company": "PayPal",
+      "name": "PayPal (frontend, India)",
+      "careers": "https://paypal.eightfold.ai/careers",
+      "fintech": true,
+      "sector": "Payments"
+    },
+    {
+      "ats": "eightfold",
+      "host": "paypal.eightfold.ai",
+      "domain": "paypal.com",
+      "slug": "full stack",
+      "location": "India",
+      "company": "PayPal",
+      "name": "PayPal (full stack, India)",
+      "careers": "https://paypal.eightfold.ai/careers",
+      "fintech": true,
+      "sector": "Payments"
+    },
+    {
+      "ats": "eightfold",
+      "host": "paypal.eightfold.ai",
+      "domain": "paypal.com",
+      "slug": "software engineer",
+      "location": "India",
+      "company": "PayPal",
+      "name": "PayPal (software engineer, India)",
+      "careers": "https://paypal.eightfold.ai/careers",
+      "fintech": true,
+      "sector": "Payments"
+    },
+    {
+      "ats": "eightfold",
+      "host": "morganstanley.eightfold.ai",
+      "domain": "morganstanley.com",
+      "slug": "frontend",
+      "location": "India",
+      "company": "Morgan Stanley",
+      "name": "Morgan Stanley (frontend, India)",
+      "careers": "https://morganstanley.eightfold.ai/careers",
+      "fintech": true,
+      "sector": "Bank"
+    },
+    {
+      "ats": "eightfold",
+      "host": "morganstanley.eightfold.ai",
+      "domain": "morganstanley.com",
+      "slug": "full stack",
+      "location": "India",
+      "company": "Morgan Stanley",
+      "name": "Morgan Stanley (full stack, India)",
+      "careers": "https://morganstanley.eightfold.ai/careers",
+      "fintech": true,
+      "sector": "Bank"
+    },
+    {
+      "ats": "eightfold",
+      "host": "morganstanley.eightfold.ai",
+      "domain": "morganstanley.com",
+      "slug": "software engineer",
+      "location": "India",
+      "company": "Morgan Stanley",
+      "name": "Morgan Stanley (software engineer, India)",
+      "careers": "https://morganstanley.eightfold.ai/careers",
+      "fintech": true,
+      "sector": "Bank"
+    },
+    {
+      "ats": "eightfold",
+      "host": "careers.qualcomm.com",
+      "domain": "qualcomm.com",
+      "slug": "frontend",
+      "location": "India",
+      "company": "Qualcomm",
+      "name": "Qualcomm (frontend, India)",
+      "careers": "https://careers.qualcomm.com/careers"
+    },
+    {
+      "ats": "eightfold",
+      "host": "careers.qualcomm.com",
+      "domain": "qualcomm.com",
+      "slug": "full stack",
+      "location": "India",
+      "company": "Qualcomm",
+      "name": "Qualcomm (full stack, India)",
+      "careers": "https://careers.qualcomm.com/careers"
+    },
+    {
+      "ats": "eightfold",
+      "host": "careers.qualcomm.com",
+      "domain": "qualcomm.com",
+      "slug": "software engineer",
+      "location": "India",
+      "company": "Qualcomm",
+      "name": "Qualcomm (software engineer, India)",
+      "careers": "https://careers.qualcomm.com/careers"
+    },
+    {
+      "ats": "eightfold",
+      "host": "citi.eightfold.ai",
+      "domain": "citi.com",
+      "slug": "frontend",
+      "location": "India",
+      "company": "Citi",
+      "name": "Citi (frontend, India)",
+      "careers": "https://citi.eightfold.ai/careers",
+      "fintech": true,
+      "sector": "Bank"
+    },
+    {
+      "ats": "eightfold",
+      "host": "citi.eightfold.ai",
+      "domain": "citi.com",
+      "slug": "full stack",
+      "location": "India",
+      "company": "Citi",
+      "name": "Citi (full stack, India)",
+      "careers": "https://citi.eightfold.ai/careers",
+      "fintech": true,
+      "sector": "Bank"
+    },
+    {
+      "ats": "eightfold",
+      "host": "citi.eightfold.ai",
+      "domain": "citi.com",
+      "slug": "software engineer",
+      "location": "India",
+      "company": "Citi",
+      "name": "Citi (software engineer, India)",
+      "careers": "https://citi.eightfold.ai/careers",
+      "fintech": true,
+      "sector": "Bank"
+    },
+    {
+      "ats": "eightfold",
+      "host": "autodesk.eightfold.ai",
+      "domain": "autodesk.com",
+      "slug": "frontend",
+      "location": "India",
+      "company": "Autodesk",
+      "name": "Autodesk (frontend, India)",
+      "careers": "https://autodesk.eightfold.ai/careers"
+    },
+    {
+      "ats": "eightfold",
+      "host": "autodesk.eightfold.ai",
+      "domain": "autodesk.com",
+      "slug": "full stack",
+      "location": "India",
+      "company": "Autodesk",
+      "name": "Autodesk (full stack, India)",
+      "careers": "https://autodesk.eightfold.ai/careers"
+    },
+    {
+      "ats": "eightfold",
+      "host": "autodesk.eightfold.ai",
+      "domain": "autodesk.com",
+      "slug": "software engineer",
+      "location": "India",
+      "company": "Autodesk",
+      "name": "Autodesk (software engineer, India)",
+      "careers": "https://autodesk.eightfold.ai/careers"
+    },
+    {
+      "ats": "eightfold",
+      "host": "vodafone.eightfold.ai",
+      "domain": "vodafone.com",
+      "slug": "frontend",
+      "location": "India",
+      "company": "Vodafone",
+      "name": "Vodafone (frontend, India)",
+      "careers": "https://vodafone.eightfold.ai/careers"
+    },
+    {
+      "ats": "eightfold",
+      "host": "vodafone.eightfold.ai",
+      "domain": "vodafone.com",
+      "slug": "full stack",
+      "location": "India",
+      "company": "Vodafone",
+      "name": "Vodafone (full stack, India)",
+      "careers": "https://vodafone.eightfold.ai/careers"
+    },
+    {
+      "ats": "eightfold",
+      "host": "vodafone.eightfold.ai",
+      "domain": "vodafone.com",
+      "slug": "software engineer",
+      "location": "India",
+      "company": "Vodafone",
+      "name": "Vodafone (software engineer, India)",
+      "careers": "https://vodafone.eightfold.ai/careers"
+    },
+    {
+      "ats": "eightfold",
+      "host": "explore.jobs.netflix.net",
+      "domain": "netflix.com",
+      "api": "apply",
+      "pages": 3,
+      "slug": "frontend",
+      "location": "",
+      "company": "Netflix",
+      "name": "Netflix (frontend)",
+      "careers": "https://explore.jobs.netflix.net/careers"
+    },
+    {
+      "ats": "eightfold",
+      "host": "explore.jobs.netflix.net",
+      "domain": "netflix.com",
+      "api": "apply",
+      "pages": 3,
+      "slug": "software engineer",
+      "location": "",
+      "company": "Netflix",
+      "name": "Netflix (software engineer)",
+      "careers": "https://explore.jobs.netflix.net/careers"
+    },
+    {
+      "ats": "oracle_hcm",
+      "host": "jpmc.fa.oraclecloud.com",
+      "site": "CX_1001",
+      "location_id": 300000000289360,
+      "slug": "frontend",
+      "company": "JPMorgan Chase",
+      "name": "JPMorgan Chase (frontend, India)",
+      "careers": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001",
+      "fintech": true,
+      "sector": "Bank"
+    },
+    {
+      "ats": "oracle_hcm",
+      "host": "jpmc.fa.oraclecloud.com",
+      "site": "CX_1001",
+      "location_id": 300000000289360,
+      "slug": "full stack",
+      "company": "JPMorgan Chase",
+      "name": "JPMorgan Chase (full stack, India)",
+      "careers": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001",
+      "fintech": true,
+      "sector": "Bank"
+    },
+    {
+      "ats": "oracle_hcm",
+      "host": "jpmc.fa.oraclecloud.com",
+      "site": "CX_1001",
+      "location_id": 300000000289360,
+      "slug": "software engineer",
+      "company": "JPMorgan Chase",
+      "name": "JPMorgan Chase (software engineer, India)",
+      "careers": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001",
+      "fintech": true,
+      "sector": "Bank"
+    },
+    {
+      "ats": "oracle_hcm",
+      "host": "eeho.fa.us2.oraclecloud.com",
+      "site": "CX_45001",
+      "location_id": 300000000106947,
+      "slug": "frontend",
+      "company": "Oracle",
+      "name": "Oracle (frontend, India)",
+      "careers": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001"
+    },
+    {
+      "ats": "oracle_hcm",
+      "host": "eeho.fa.us2.oraclecloud.com",
+      "site": "CX_45001",
+      "location_id": 300000000106947,
+      "slug": "full stack",
+      "company": "Oracle",
+      "name": "Oracle (full stack, India)",
+      "careers": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001"
+    },
+    {
+      "ats": "oracle_hcm",
+      "host": "eeho.fa.us2.oraclecloud.com",
+      "site": "CX_45001",
+      "location_id": 300000000106947,
+      "slug": "software engineer",
+      "company": "Oracle",
+      "name": "Oracle (software engineer, India)",
+      "careers": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001"
+    },
+    {
+      "ats": "google",
+      "slug": "frontend",
+      "location": "India",
+      "name": "Google (frontend, India)",
+      "company": "Google",
+      "careers": "https://www.google.com/about/careers/applications/jobs/results"
+    },
+    {
+      "ats": "google",
+      "slug": "full stack",
+      "location": "India",
+      "name": "Google (full stack, India)",
+      "company": "Google",
+      "careers": "https://www.google.com/about/careers/applications/jobs/results"
+    },
+    {
+      "ats": "google",
+      "slug": "software engineer",
+      "location": "India",
+      "name": "Google (software engineer, India)",
+      "company": "Google",
+      "careers": "https://www.google.com/about/careers/applications/jobs/results"
+    },
+    {
+      "ats": "google",
+      "slug": "software engineer",
+      "location": "Singapore",
+      "name": "Google (software engineer, Singapore)",
+      "company": "Google",
+      "careers": "https://www.google.com/about/careers/applications/jobs/results"
+    },
+    {
+      "ats": "google",
+      "slug": "software engineer",
+      "location": "United Kingdom",
+      "name": "Google (software engineer, United Kingdom)",
+      "company": "Google",
+      "careers": "https://www.google.com/about/careers/applications/jobs/results"
+    },
+    {
+      "ats": "google",
+      "slug": "software engineer",
+      "location": "United Arab Emirates",
+      "name": "Google (software engineer, United Arab Emirates)",
+      "company": "Google",
+      "careers": "https://www.google.com/about/careers/applications/jobs/results"
+    },
+    {
+      "ats": "google",
+      "slug": "software engineer",
+      "location": "Canada",
+      "name": "Google (software engineer, Canada)",
+      "company": "Google",
+      "careers": "https://www.google.com/about/careers/applications/jobs/results"
+    },
+    {
+      "ats": "google",
+      "slug": "software engineer",
+      "location": "Australia",
+      "name": "Google (software engineer, Australia)",
+      "company": "Google",
+      "careers": "https://www.google.com/about/careers/applications/jobs/results"
+    },
+    {
+      "ats": "google",
+      "slug": "software engineer",
+      "location": "Japan",
+      "name": "Google (software engineer, Japan)",
+      "company": "Google",
+      "careers": "https://www.google.com/about/careers/applications/jobs/results"
+    },
+    {
+      "ats": "apple",
+      "slug": "frontend",
+      "location": "india-INDC",
+      "name": "Apple (frontend, India)",
+      "company": "Apple",
+      "careers": "https://jobs.apple.com/en-in/search"
+    },
+    {
+      "ats": "apple",
+      "slug": "software engineer",
+      "location": "india-INDC",
+      "name": "Apple (software engineer, India)",
+      "company": "Apple",
+      "careers": "https://jobs.apple.com/en-in/search"
+    },
+    {
+      "ats": "atlassian",
+      "name": "Atlassian careers",
+      "company": "Atlassian",
+      "careers": "https://www.atlassian.com/company/careers/all-jobs"
+    },
+    {
+      "ats": "ibm",
+      "slug": "frontend",
+      "country": "India",
+      "name": "IBM (frontend, India)",
+      "company": "IBM",
+      "careers": "https://www.ibm.com/careers/search"
+    },
+    {
+      "ats": "ibm",
+      "slug": "full stack",
+      "country": "India",
+      "name": "IBM (full stack, India)",
+      "company": "IBM",
+      "careers": "https://www.ibm.com/careers/search"
+    },
+    {
+      "ats": "ibm",
+      "slug": "software engineer",
+      "country": "India",
+      "name": "IBM (software engineer, India)",
+      "company": "IBM",
+      "careers": "https://www.ibm.com/careers/search"
+    },
+    {
+      "ats": "ibm",
+      "slug": "software engineer",
+      "country": "Singapore",
+      "name": "IBM (software engineer, Singapore)",
+      "company": "IBM",
+      "careers": "https://www.ibm.com/careers/search"
+    },
+    {
+      "ats": "ibm",
+      "slug": "software engineer",
+      "country": "United Kingdom",
+      "name": "IBM (software engineer, United Kingdom)",
+      "company": "IBM",
+      "careers": "https://www.ibm.com/careers/search"
+    },
+    {
+      "ats": "ibm",
+      "slug": "software engineer",
+      "country": "United Arab Emirates",
+      "name": "IBM (software engineer, United Arab Emirates)",
+      "company": "IBM",
+      "careers": "https://www.ibm.com/careers/search"
+    },
+    {
+      "ats": "tiktok",
+      "slug": "frontend",
+      "location_code": "CT_163",
+      "name": "TikTok (frontend, Singapore)",
+      "company": "TikTok",
+      "careers": "https://lifeattiktok.com/search"
+    },
+    {
+      "ats": "tiktok",
+      "slug": "full stack",
+      "location_code": "CT_163",
+      "name": "TikTok (full stack, Singapore)",
+      "company": "TikTok",
+      "careers": "https://lifeattiktok.com/search"
+    },
+    {
+      "ats": "tiktok",
+      "slug": "software engineer",
+      "location_code": "CT_163",
+      "name": "TikTok (software engineer, Singapore)",
+      "company": "TikTok",
+      "careers": "https://lifeattiktok.com/search"
+    },
+    {
+      "ats": "amazon",
+      "slug": "front end engineer",
+      "country": "IND",
+      "name": "Amazon Jobs (front end engineer, IND)",
+      "company": "Amazon",
+      "careers": "https://www.amazon.jobs"
+    },
+    {
+      "ats": "amazon",
+      "slug": "software development engineer",
+      "country": "IND",
+      "name": "Amazon Jobs (software development engineer, IND)",
+      "company": "Amazon",
+      "careers": "https://www.amazon.jobs"
+    },
+    {
+      "ats": "amazon",
+      "slug": "front end engineer",
+      "country": "SGP",
+      "name": "Amazon Jobs (front end engineer, SGP)",
+      "company": "Amazon",
+      "careers": "https://www.amazon.jobs"
+    },
+    {
+      "ats": "amazon",
+      "slug": "software development engineer",
+      "country": "SGP",
+      "name": "Amazon Jobs (software development engineer, SGP)",
+      "company": "Amazon",
+      "careers": "https://www.amazon.jobs"
+    },
+    {
+      "ats": "amazon",
+      "slug": "front end engineer",
+      "country": "ARE",
+      "name": "Amazon Jobs (front end engineer, ARE)",
+      "company": "Amazon",
+      "careers": "https://www.amazon.jobs"
+    },
+    {
+      "ats": "amazon",
+      "slug": "software development engineer",
+      "country": "ARE",
+      "name": "Amazon Jobs (software development engineer, ARE)",
+      "company": "Amazon",
+      "careers": "https://www.amazon.jobs"
+    },
+    {
+      "ats": "amazon",
+      "slug": "front end engineer",
+      "country": "SAU",
+      "name": "Amazon Jobs (front end engineer, SAU)",
+      "company": "Amazon",
+      "careers": "https://www.amazon.jobs"
+    },
+    {
+      "ats": "amazon",
+      "slug": "software development engineer",
+      "country": "SAU",
+      "name": "Amazon Jobs (software development engineer, SAU)",
+      "company": "Amazon",
+      "careers": "https://www.amazon.jobs"
+    },
+    {
+      "ats": "amazon",
+      "slug": "front end engineer",
+      "country": "IRL",
+      "name": "Amazon Jobs (front end engineer, IRL)",
+      "company": "Amazon",
+      "careers": "https://www.amazon.jobs"
+    },
+    {
+      "ats": "amazon",
+      "slug": "software development engineer",
+      "country": "IRL",
+      "name": "Amazon Jobs (software development engineer, IRL)",
+      "company": "Amazon",
+      "careers": "https://www.amazon.jobs"
+    },
+    {
+      "ats": "amazon",
+      "slug": "front end engineer",
+      "country": "GBR",
+      "name": "Amazon Jobs (front end engineer, GBR)",
+      "company": "Amazon",
+      "careers": "https://www.amazon.jobs"
+    },
+    {
+      "ats": "amazon",
+      "slug": "software development engineer",
+      "country": "GBR",
+      "name": "Amazon Jobs (software development engineer, GBR)",
+      "company": "Amazon",
+      "careers": "https://www.amazon.jobs"
+    },
+    {
+      "ats": "amazon",
+      "slug": "front end engineer",
+      "country": "DEU",
+      "name": "Amazon Jobs (front end engineer, DEU)",
+      "company": "Amazon",
+      "careers": "https://www.amazon.jobs"
+    },
+    {
+      "ats": "amazon",
+      "slug": "software development engineer",
+      "country": "DEU",
+      "name": "Amazon Jobs (software development engineer, DEU)",
+      "company": "Amazon",
+      "careers": "https://www.amazon.jobs"
+    },
+    {
+      "ats": "amazon",
+      "slug": "front end engineer",
+      "country": "NLD",
+      "name": "Amazon Jobs (front end engineer, NLD)",
+      "company": "Amazon",
+      "careers": "https://www.amazon.jobs"
+    },
+    {
+      "ats": "amazon",
+      "slug": "software development engineer",
+      "country": "NLD",
+      "name": "Amazon Jobs (software development engineer, NLD)",
+      "company": "Amazon",
+      "careers": "https://www.amazon.jobs"
+    },
+    {
+      "ats": "amazon",
+      "slug": "front end engineer",
+      "country": "CAN",
+      "name": "Amazon Jobs (front end engineer, CAN)",
+      "company": "Amazon",
+      "careers": "https://www.amazon.jobs"
+    },
+    {
+      "ats": "amazon",
+      "slug": "software development engineer",
+      "country": "CAN",
+      "name": "Amazon Jobs (software development engineer, CAN)",
+      "company": "Amazon",
+      "careers": "https://www.amazon.jobs"
+    },
+    {
+      "ats": "amazon",
+      "slug": "front end engineer",
+      "country": "JPN",
+      "name": "Amazon Jobs (front end engineer, JPN)",
+      "company": "Amazon",
+      "careers": "https://www.amazon.jobs"
+    },
+    {
+      "ats": "amazon",
+      "slug": "software development engineer",
+      "country": "JPN",
+      "name": "Amazon Jobs (software development engineer, JPN)",
+      "company": "Amazon",
+      "careers": "https://www.amazon.jobs"
+    },
+    {
+      "ats": "amazon",
+      "slug": "front end engineer",
+      "country": "AUS",
+      "name": "Amazon Jobs (front end engineer, AUS)",
+      "company": "Amazon",
+      "careers": "https://www.amazon.jobs"
+    },
+    {
+      "ats": "amazon",
+      "slug": "software development engineer",
+      "country": "AUS",
+      "name": "Amazon Jobs (software development engineer, AUS)",
+      "company": "Amazon",
+      "careers": "https://www.amazon.jobs"
+    },
+    {
+      "ats": "amazon",
+      "slug": "front end engineer",
+      "country": "LUX",
+      "name": "Amazon Jobs (front end engineer, LUX)",
+      "company": "Amazon",
+      "careers": "https://www.amazon.jobs"
+    },
+    {
+      "ats": "amazon",
+      "slug": "software development engineer",
+      "country": "LUX",
+      "name": "Amazon Jobs (software development engineer, LUX)",
+      "company": "Amazon",
+      "careers": "https://www.amazon.jobs"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "react",
+      "location": "India",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (react, India)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "node.js",
+      "location": "India",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (node.js, India)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "full stack",
+      "location": "India",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (full stack, India)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "frontend",
+      "location": "India",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (frontend, India)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "react",
+      "location": "United Arab Emirates",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (react, United Arab Emirates)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "node.js",
+      "location": "United Arab Emirates",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (node.js, United Arab Emirates)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "full stack",
+      "location": "United Arab Emirates",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (full stack, United Arab Emirates)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "frontend",
+      "location": "United Arab Emirates",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (frontend, United Arab Emirates)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "react",
+      "location": "Saudi Arabia",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (react, Saudi Arabia)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "node.js",
+      "location": "Saudi Arabia",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (node.js, Saudi Arabia)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "full stack",
+      "location": "Saudi Arabia",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (full stack, Saudi Arabia)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "frontend",
+      "location": "Saudi Arabia",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (frontend, Saudi Arabia)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "react",
+      "location": "Qatar",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (react, Qatar)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "node.js",
+      "location": "Qatar",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (node.js, Qatar)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "full stack",
+      "location": "Qatar",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (full stack, Qatar)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "frontend",
+      "location": "Qatar",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (frontend, Qatar)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "react",
+      "location": "Netherlands",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (react, Netherlands)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "node.js",
+      "location": "Netherlands",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (node.js, Netherlands)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "full stack",
+      "location": "Netherlands",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (full stack, Netherlands)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "frontend",
+      "location": "Netherlands",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (frontend, Netherlands)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "react",
+      "location": "Germany",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (react, Germany)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "node.js",
+      "location": "Germany",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (node.js, Germany)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "full stack",
+      "location": "Germany",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (full stack, Germany)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "frontend",
+      "location": "Germany",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (frontend, Germany)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "react",
+      "location": "Ireland",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (react, Ireland)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "node.js",
+      "location": "Ireland",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (node.js, Ireland)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "full stack",
+      "location": "Ireland",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (full stack, Ireland)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "frontend",
+      "location": "Ireland",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (frontend, Ireland)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "react",
+      "location": "United Kingdom",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (react, United Kingdom)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "node.js",
+      "location": "United Kingdom",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (node.js, United Kingdom)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "full stack",
+      "location": "United Kingdom",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (full stack, United Kingdom)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "frontend",
+      "location": "United Kingdom",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (frontend, United Kingdom)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "react",
+      "location": "Sweden",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (react, Sweden)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "node.js",
+      "location": "Sweden",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (node.js, Sweden)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "full stack",
+      "location": "Sweden",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (full stack, Sweden)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "frontend",
+      "location": "Sweden",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (frontend, Sweden)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "react",
+      "location": "Denmark",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (react, Denmark)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "node.js",
+      "location": "Denmark",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (node.js, Denmark)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "full stack",
+      "location": "Denmark",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (full stack, Denmark)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "frontend",
+      "location": "Denmark",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (frontend, Denmark)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "react",
+      "location": "Switzerland",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (react, Switzerland)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "node.js",
+      "location": "Switzerland",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (node.js, Switzerland)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "full stack",
+      "location": "Switzerland",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (full stack, Switzerland)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "frontend",
+      "location": "Switzerland",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (frontend, Switzerland)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "react",
+      "location": "Luxembourg",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (react, Luxembourg)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "node.js",
+      "location": "Luxembourg",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (node.js, Luxembourg)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "full stack",
+      "location": "Luxembourg",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (full stack, Luxembourg)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "frontend",
+      "location": "Luxembourg",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (frontend, Luxembourg)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "react",
+      "location": "Singapore",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (react, Singapore)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "node.js",
+      "location": "Singapore",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (node.js, Singapore)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "full stack",
+      "location": "Singapore",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (full stack, Singapore)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "frontend",
+      "location": "Singapore",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (frontend, Singapore)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "react",
+      "location": "Japan",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (react, Japan)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "node.js",
+      "location": "Japan",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (node.js, Japan)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "full stack",
+      "location": "Japan",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (full stack, Japan)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "frontend",
+      "location": "Japan",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (frontend, Japan)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "react",
+      "location": "Australia",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (react, Australia)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "node.js",
+      "location": "Australia",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (node.js, Australia)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "full stack",
+      "location": "Australia",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (full stack, Australia)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "frontend",
+      "location": "Australia",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (frontend, Australia)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "react",
+      "location": "Canada",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (react, Canada)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "node.js",
+      "location": "Canada",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (node.js, Canada)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "full stack",
+      "location": "Canada",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (full stack, Canada)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "frontend",
+      "location": "Canada",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (frontend, Canada)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "react",
+      "location": "United States",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (react, United States)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "node.js",
+      "location": "United States",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (node.js, United States)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "full stack",
+      "location": "United States",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (full stack, United States)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "frontend",
+      "location": "United States",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (frontend, United States)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "software engineer",
+      "location": "India",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (software engineer, India)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "javascript",
+      "location": "India",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (javascript, India)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "software engineer",
+      "location": "United Arab Emirates",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (software engineer, United Arab Emirates)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "javascript",
+      "location": "United Arab Emirates",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (javascript, United Arab Emirates)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "software engineer",
+      "location": "Saudi Arabia",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (software engineer, Saudi Arabia)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "javascript",
+      "location": "Saudi Arabia",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (javascript, Saudi Arabia)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "software engineer",
+      "location": "Qatar",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (software engineer, Qatar)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "javascript",
+      "location": "Qatar",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (javascript, Qatar)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "software engineer",
+      "location": "Netherlands",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (software engineer, Netherlands)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "javascript",
+      "location": "Netherlands",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (javascript, Netherlands)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "software engineer",
+      "location": "Germany",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (software engineer, Germany)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "javascript",
+      "location": "Germany",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (javascript, Germany)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "software engineer",
+      "location": "Ireland",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (software engineer, Ireland)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "javascript",
+      "location": "Ireland",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (javascript, Ireland)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "software engineer",
+      "location": "United Kingdom",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (software engineer, United Kingdom)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "javascript",
+      "location": "United Kingdom",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (javascript, United Kingdom)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "software engineer",
+      "location": "Sweden",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (software engineer, Sweden)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "javascript",
+      "location": "Sweden",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (javascript, Sweden)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "software engineer",
+      "location": "Denmark",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (software engineer, Denmark)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "javascript",
+      "location": "Denmark",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (javascript, Denmark)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "software engineer",
+      "location": "Switzerland",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (software engineer, Switzerland)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "javascript",
+      "location": "Switzerland",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (javascript, Switzerland)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "software engineer",
+      "location": "Luxembourg",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (software engineer, Luxembourg)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "javascript",
+      "location": "Luxembourg",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (javascript, Luxembourg)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "software engineer",
+      "location": "Singapore",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (software engineer, Singapore)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "javascript",
+      "location": "Singapore",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (javascript, Singapore)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "software engineer",
+      "location": "Japan",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (software engineer, Japan)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "javascript",
+      "location": "Japan",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (javascript, Japan)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "software engineer",
+      "location": "Australia",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (software engineer, Australia)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "javascript",
+      "location": "Australia",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (javascript, Australia)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "software engineer",
+      "location": "Canada",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (software engineer, Canada)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "javascript",
+      "location": "Canada",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (javascript, Canada)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "software engineer",
+      "location": "United States",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (software engineer, United States)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "javascript",
+      "location": "United States",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (javascript, United States)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "fintech",
+      "location": "India",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (fintech, India)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "next.js",
+      "location": "India",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (next.js, India)"
+    },
+    {
+      "ats": "workable_search",
+      "slug": "typescript",
+      "location": "India",
+      "pages": 2,
+      "day_range": 7,
+      "name": "Workable search (typescript, India)"
+    },
+    {
+      "ats": "cutshort",
+      "slug": "reactjs-jobs-in-bangalore-bengaluru",
+      "name": "Cutshort (React, Bangalore)"
+    },
+    {
+      "ats": "cutshort",
+      "slug": "nodejs-jobs-in-bangalore-bengaluru",
+      "name": "Cutshort (Node, Bangalore)"
+    },
+    {
+      "ats": "cutshort",
+      "slug": "frontend-developer-jobs-in-bangalore-bengaluru",
+      "name": "Cutshort (Frontend, Bangalore)"
+    },
+    {
+      "ats": "himalayas",
+      "slug": "react",
+      "name": "Himalayas (react, open to India)",
+      "country": "India"
+    },
+    {
+      "ats": "himalayas",
+      "slug": "frontend",
+      "name": "Himalayas (frontend, open to India)",
+      "country": "India"
+    },
+    {
+      "ats": "himalayas",
+      "slug": "full stack",
+      "name": "Himalayas (full stack, open to India)",
+      "country": "India"
+    },
+    {
+      "ats": "himalayas",
+      "slug": "javascript",
+      "name": "Himalayas (javascript, open to India)",
+      "country": "India"
+    },
+    {
+      "ats": "himalayas",
+      "slug": "node",
+      "name": "Himalayas (node, open to India)",
+      "country": "India"
+    },
+    {
+      "ats": "himalayas",
+      "slug": "typescript",
+      "name": "Himalayas (typescript, open to India)",
+      "country": "India"
+    },
+    {
+      "ats": "himalayas",
+      "slug": "next.js",
+      "name": "Himalayas (next.js, open to India)",
+      "country": "India"
+    },
+    {
+      "ats": "mycareersfuture",
+      "slug": "react",
+      "name": "MyCareersFuture (react)"
+    },
+    {
+      "ats": "mycareersfuture",
+      "slug": "frontend",
+      "name": "MyCareersFuture (frontend)"
+    },
+    {
+      "ats": "mycareersfuture",
+      "slug": "full stack",
+      "name": "MyCareersFuture (full stack)"
+    },
+    {
+      "ats": "mycareersfuture",
+      "slug": "node.js",
+      "name": "MyCareersFuture (node.js)"
+    },
+    {
+      "ats": "mycareersfuture",
+      "slug": "fintech",
+      "name": "MyCareersFuture (fintech)"
+    },
+    {
+      "ats": "arbeitnow",
+      "name": "Arbeitnow (visa sponsorship)",
+      "visa_sponsorship": true,
+      "pages": 3
+    },
+    {
+      "ats": "remotive",
+      "slug": "software-dev",
+      "name": "Remotive (software development)"
+    },
+    {
+      "ats": "remoteok",
+      "name": "Remote OK"
+    }
+  ],
+  "discover_boards": true,
+  "discover_per_run": 30,
+  "workers": 32
+}
