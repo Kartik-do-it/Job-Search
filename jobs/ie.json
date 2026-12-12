@@ -1,0 +1,99 @@
+{
+  "key": "ie",
+  "name": "Ireland",
+  "updated": "2026-12-12T14:53:06Z",
+  "jobs": [
+    {
+      "id": "greenhouse:toast:8476643",
+      "company": "Toast",
+      "title": "Full Stack Software Engineer II, Fintech Intelligence & Reporting",
+      "location": "Dublin, Ireland",
+      "url": "https://careers.toasttab.com/jobs?gh_jid=8476643",
+      "source": "Company careers",
+      "posted": "2026-12-11",
+      "salary": "",
+      "target": false,
+      "fintech": true,
+      "sector": "Fintech",
+      "fit": 76,
+      "years": null,
+      "stretch": false,
+      "why": "Frontend / full-stack role, React, TypeScript, GraphQL, AWS, SQL, Fintech, Payments",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-11T23:34:16Z",
+      "closed": false
+    },
+    {
+      "id": "greenhouse:elastic:8477762",
+      "company": "Elastic",
+      "title": "Software Engineer II – Platform Observability & Analytics",
+      "location": "Ireland",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8477762&gh_jid=8477762",
+      "source": "Company careers",
+      "posted": "2026-12-11",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 40,
+      "years": 3,
+      "stretch": false,
+      "why": "Node.js",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-11T23:34:16Z",
+      "closed": false
+    },
+    {
+      "id": "greenhouse:stripe:8419657",
+      "company": "Stripe",
+      "title": "Software Engineer, Differentiated Onboarding",
+      "location": "Dublin",
+      "url": "https://stripe.com/jobs/search?gh_jid=8419657",
+      "source": "Company careers",
+      "posted": "2026-12-08",
+      "salary": "",
+      "target": true,
+      "fintech": true,
+      "sector": "Payments",
+      "fit": 37,
+      "years": 2,
+      "stretch": false,
+      "why": "Payments",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-10T12:13:15Z",
+      "closed": false
+    },
+    {
+      "id": "greenhouse:toast:8472679",
+      "company": "Toast",
+      "title": "Backend Software Engineer II, Funds Management",
+      "location": "Dublin, Ireland",
+      "url": "https://careers.toasttab.com/jobs?gh_jid=8472679",
+      "source": "Company careers",
+      "posted": "2026-12-10",
+      "salary": "",
+      "target": false,
+      "fintech": true,
+      "sector": "Payments",
+      "fit": 36,
+      "years": 3,
+      "stretch": false,
+      "why": "Microservices, AWS, Fintech, Payments",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-11T06:01:18Z",
+      "closed": false
+    }
+  ]
+}

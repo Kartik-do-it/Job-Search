@@ -1,0 +1,76 @@
+{
+  "key": "au",
+  "name": "Australia",
+  "updated": "2026-12-12T14:53:06Z",
+  "jobs": [
+    {
+      "id": "ashby:kaluza:a0eeae4a-b8a7-4169-b844-494d755084da",
+      "company": "Kaluza",
+      "title": "Software Engineer - 12 month FTC",
+      "location": "Melbourne, Australia",
+      "url": "https://jobs.ashbyhq.com/kaluza/a0eeae4a-b8a7-4169-b844-494d755084da",
+      "source": "Company careers",
+      "posted": "2026-12-08",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 53,
+      "years": 2,
+      "stretch": false,
+      "why": "TypeScript, PostgreSQL, AWS",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-10T12:13:15Z",
+      "closed": false
+    },
+    {
+      "id": "greenhouse:block:5505326008",
+      "company": "Block",
+      "title": "Software Engineer, Bank Rails",
+      "location": "Melbourne, Australia",
+      "url": "http://block.xyz/careers/jobs/5505326008?gh_jid=5505326008",
+      "source": "Company careers",
+      "posted": "2026-12-11",
+      "salary": "",
+      "target": false,
+      "fintech": true,
+      "sector": "Payments",
+      "fit": 37,
+      "years": 3,
+      "stretch": false,
+      "why": "Redis, Microservices, AWS, Payments",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-11T23:34:16Z",
+      "closed": false
+    },
+    {
+      "id": "amazon:10623961",
+      "company": "Amazon",
+      "title": "Software Development Engineer, Internet Edge Network",
+      "location": "Sydney, New South Wales, AUS",
+      "url": "https://www.amazon.jobs/en/jobs/10623961/software-development-engineer-internet-edge-network",
+      "source": "Company careers",
+      "posted": "2026-12-10",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 36,
+      "years": 2,
+      "stretch": false,
+      "why": "AWS",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-11T06:01:18Z",
+      "closed": false
+    }
+  ]
+}

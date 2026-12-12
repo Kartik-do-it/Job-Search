@@ -1,0 +1,30 @@
+{
+  "key": "sa",
+  "name": "Saudi Arabia",
+  "updated": "2026-12-12T14:53:06Z",
+  "jobs": [
+    {
+      "id": "workable:lucidya:EBC77D72AE",
+      "company": "Lucidya",
+      "title": "10x Backend Software Engineer - Saudi National",
+      "location": "Riyadh, Saudi Arabia",
+      "url": "https://apply.workable.com/j/EBC77D72AE",
+      "source": "Company careers",
+      "posted": "2026-12-07",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 35,
+      "years": null,
+      "stretch": false,
+      "why": "Title match only - this listing has no description",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-10T12:13:15Z",
+      "closed": false
+    }
+  ]
+}

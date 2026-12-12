@@ -1,0 +1,80 @@
+{
+  "key": "nl",
+  "name": "Netherlands",
+  "updated": "2026-12-12T14:53:06Z",
+  "jobs": [
+    {
+      "id": "arbeitnow:frontend-engineer-zoetermeer-117629",
+      "company": "Shiftbase B.V.",
+      "title": "Frontend Engineer",
+      "location": "Zoetermeer, Zuid-Holland, Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/shiftbase-bv/frontend-engineer-zoetermeer-117629",
+      "source": "Arbeitnow",
+      "posted": "2026-12-12",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 75,
+      "years": 3,
+      "stretch": false,
+      "why": "Frontend / full-stack role, React, TypeScript, Testing",
+      "visa": [
+        "Mentions visa sponsorship or relocation"
+      ],
+      "visa_level": "good",
+      "found": "2026-12-12T14:53:06Z",
+      "closed": false
+    },
+    {
+      "id": "arbeitnow:full-stack-developer-eindhoven-23195",
+      "company": "GradeMatch",
+      "title": "Full Stack Developer",
+      "location": "Eindhoven, Noord-Brabant, Nederland",
+      "url": "https://www.arbeitnow.nl/jobs/companies/gradematch/full-stack-developer-eindhoven-23195",
+      "source": "Arbeitnow",
+      "posted": "2026-12-11",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 71,
+      "years": null,
+      "stretch": false,
+      "why": "Frontend / full-stack role, React, TypeScript, JavaScript, Microservices",
+      "visa": [
+        "Mentions visa sponsorship or relocation",
+        "Asks for Dutch",
+        "Posting is written in Dutch"
+      ],
+      "visa_level": "good",
+      "found": "2026-12-11T23:34:16Z",
+      "closed": false
+    },
+    {
+      "id": "arbeitnow:backend-developer-eindhoven-257496",
+      "company": "GradeMatch",
+      "title": "Backend Developer",
+      "location": "Eindhoven, Noord-Brabant, Nederland",
+      "url": "https://www.arbeitnow.nl/jobs/companies/gradematch/backend-developer-eindhoven-257496",
+      "source": "Arbeitnow",
+      "posted": "2026-12-11",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 45,
+      "years": null,
+      "stretch": false,
+      "why": "TypeScript, JavaScript, Microservices, Docker, Azure, AWS, SQL",
+      "visa": [
+        "Mentions visa sponsorship or relocation",
+        "Asks for Dutch",
+        "Posting is written in Dutch"
+      ],
+      "visa_level": "good",
+      "found": "2026-12-11T23:34:16Z",
+      "closed": false
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "key": "de",
+  "name": "Germany",
+  "updated": "2026-12-12T14:53:06Z",
+  "jobs": [
+    {
+      "id": "arbeitnow:product-engineer-gn-berlin-250668",
+      "company": "Ingestro",
+      "title": "Product Engineer (gn)",
+      "location": "Berlin, Berlin, Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/ingestro/product-engineer-gn-berlin-250668",
+      "source": "Arbeitnow",
+      "posted": "2026-12-07",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 73,
+      "years": 3,
+      "stretch": false,
+      "why": "Frontend / full-stack role, React, TypeScript, AWS",
+      "visa": [
+        "Mentions visa sponsorship or relocation"
+      ],
+      "visa_level": "good",
+      "found": "2026-12-10T12:13:15Z",
+      "closed": false
+    }
+  ]
+}
