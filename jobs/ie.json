@@ -1,0 +1,54 @@
+{
+  "key": "ie",
+  "name": "Ireland",
+  "updated": "2026-12-19T12:08:25Z",
+  "jobs": [
+    {
+      "id": "greenhouse:twilio:8494647",
+      "company": "Twilio",
+      "title": "Software Engineer Supernetwork",
+      "location": "Remote - Ireland",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8494647",
+      "source": "Company careers",
+      "posted": "2026-12-16",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 37,
+      "years": 2,
+      "stretch": false,
+      "why": "Payments",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-18T22:05:58Z",
+      "closed": false
+    },
+    {
+      "id": "ashby:elevenlabs:5f83c6ff-bc79-4199-ba59-6abab6d69567",
+      "company": "ElevenLabs",
+      "title": "Full-Stack Engineer (Frontend Leaning) - ElevenAI",
+      "location": "United Kingdom / Dublin / Hungary / Bulgaria / Switzerland / Denmark / Sweden / Zurich / Stockholm / London / Czechia / UAE / Berlin",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/5f83c6ff-bc79-4199-ba59-6abab6d69567",
+      "source": "Company careers",
+      "posted": "2026-12-14",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 49,
+      "years": null,
+      "stretch": false,
+      "why": "Frontend / full-stack role, TypeScript, JavaScript",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-15T01:48:02Z",
+      "closed": true,
+      "closed_on": "2026-12-16"
+    }
+  ]
+}

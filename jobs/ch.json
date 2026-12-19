@@ -1,0 +1,55 @@
+{
+  "key": "ch",
+  "name": "Switzerland",
+  "updated": "2026-12-19T12:08:25Z",
+  "jobs": [
+    {
+      "id": "arbeitnow:software-engineer-zurich-422637",
+      "company": "Keyfactorinc",
+      "title": "Software Engineer",
+      "location": "Zurich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/keyfactorinc/software-engineer-zurich-422637",
+      "source": "Arbeitnow",
+      "posted": "2026-12-15",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 40,
+      "years": 2,
+      "stretch": false,
+      "why": "REST APIs, Microservices",
+      "visa": [
+        "Mentions visa sponsorship or relocation",
+        "Asks for an existing right to work"
+      ],
+      "visa_level": "good",
+      "found": "2026-12-16T02:27:31Z",
+      "closed": false
+    },
+    {
+      "id": "ashby:elevenlabs:5f83c6ff-bc79-4199-ba59-6abab6d69567",
+      "company": "ElevenLabs",
+      "title": "Full-Stack Engineer (Frontend Leaning) - ElevenAI",
+      "location": "United Kingdom / Dublin / Hungary / Bulgaria / Switzerland / Denmark / Sweden / Zurich / Stockholm / London / Czechia / UAE / Berlin",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/5f83c6ff-bc79-4199-ba59-6abab6d69567",
+      "source": "Company careers",
+      "posted": "2026-12-14",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 49,
+      "years": null,
+      "stretch": false,
+      "why": "Frontend / full-stack role, TypeScript, JavaScript",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-15T01:48:02Z",
+      "closed": true,
+      "closed_on": "2026-12-16"
+    }
+  ]
+}

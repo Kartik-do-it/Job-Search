@@ -1,0 +1,30 @@
+{
+  "key": "au",
+  "name": "Australia",
+  "updated": "2026-12-19T12:08:25Z",
+  "jobs": [
+    {
+      "id": "amazon:10610800",
+      "company": "Amazon",
+      "title": "Software Development Engineer, Building Connectivity Engineering",
+      "location": "Sydney, New South Wales, AUS",
+      "url": "https://www.amazon.jobs/en/jobs/10610800/software-development-engineer-building-connectivity-engineering",
+      "source": "Company careers",
+      "posted": "2026-12-14",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 36,
+      "years": 2,
+      "stretch": false,
+      "why": "AWS",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-15T01:48:02Z",
+      "closed": false
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "key": "nl",
+  "name": "Netherlands",
+  "updated": "2026-12-19T12:08:25Z",
+  "jobs": [
+    {
+      "id": "arbeitnow:frontend-engineer-zoetermeer-117629",
+      "company": "Shiftbase B.V.",
+      "title": "Frontend Engineer",
+      "location": "Zoetermeer, Zuid-Holland, Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/shiftbase-bv/frontend-engineer-zoetermeer-117629",
+      "source": "Arbeitnow",
+      "posted": "2026-12-12",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 75,
+      "years": 3,
+      "stretch": false,
+      "why": "Frontend / full-stack role, React, TypeScript, Testing",
+      "visa": [
+        "Mentions visa sponsorship or relocation"
+      ],
+      "visa_level": "good",
+      "found": "2026-12-12T14:53:06Z",
+      "closed": false
+    },
+    {
+      "id": "arbeitnow:ai-software-engineer-veenendaal-112271",
+      "company": "Friday Recruitment",
+      "title": "AI Software Engineer",
+      "location": "Veenendaal, Utrecht, Nederland",
+      "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/ai-software-engineer-veenendaal-112271",
+      "source": "Arbeitnow",
+      "posted": "2026-12-16",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 63,
+      "years": null,
+      "stretch": false,
+      "why": "React, Node.js, JavaScript, MongoDB, Azure, SQL",
+      "visa": [
+        "Mentions visa sponsorship or relocation",
+        "Asks for Dutch",
+        "Posting is written in Dutch"
+      ],
+      "visa_level": "good",
+      "found": "2026-12-17T00:13:27Z",
+      "closed": false
+    },
+    {
+      "id": "arbeitnow:forward-deployed-engineer-full-stack-amsterdam-488717",
+      "company": "Databricks",
+      "title": "Forward Deployed Engineer - full Stack",
+      "location": "Amsterdam",
+      "url": "https://www.arbeitnow.nl/jobs/companies/databricks/forward-deployed-engineer-full-stack-amsterdam-488717",
+      "source": "Arbeitnow",
+      "posted": "2026-12-18",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 51,
+      "years": null,
+      "stretch": false,
+      "why": "Frontend / full-stack role, TypeScript, JavaScript, Azure, AWS",
+      "visa": [
+        "Mentions visa sponsorship or relocation"
+      ],
+      "visa_level": "good",
+      "found": "2026-12-18T22:05:58Z",
+      "closed": false
+    },
+    {
+      "id": "arbeitnow:software-engineer-python-programmable-networking-amsterdam-295645",
+      "company": "Telnyx",
+      "title": "Software Engineer (Python) — Programmable Networking",
+      "location": "Amsterdam",
+      "url": "https://www.arbeitnow.nl/jobs/companies/telnyx/software-engineer-python-programmable-networking-amsterdam-295645",
+      "source": "Arbeitnow",
+      "posted": "2026-12-16",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 46,
+      "years": null,
+      "stretch": false,
+      "why": "Node.js, PostgreSQL, REST APIs, Docker, Azure, AWS, SQL",
+      "visa": [
+        "Mentions visa sponsorship or relocation"
+      ],
+      "visa_level": "good",
+      "found": "2026-12-16T17:19:28Z",
+      "closed": false
+    },
+    {
+      "id": "arbeitnow:graduate-asic-front-end-design-engineer-amsterdam-368147",
+      "company": "Optiverus",
+      "title": "Graduate ASIC Front-End Design Engineer",
+      "location": "Amsterdam",
+      "url": "https://www.arbeitnow.nl/jobs/companies/optiverus/graduate-asic-front-end-design-engineer-amsterdam-368147",
+      "source": "Arbeitnow",
+      "posted": "2026-12-18",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 44,
+      "years": null,
+      "stretch": false,
+      "why": "Frontend / full-stack role, Node.js",
+      "visa": [
+        "Mentions visa sponsorship or relocation"
+      ],
+      "visa_level": "good",
+      "found": "2026-12-18T22:05:58Z",
+      "closed": false
+    },
+    {
+      "id": "arbeitnow:software-engineer-generalist-amsterdam-21578",
+      "company": "Monumental",
+      "title": "Software Engineer, Generalist",
+      "location": "Amsterdam",
+      "url": "https://www.arbeitnow.nl/jobs/companies/monumental/software-engineer-generalist-amsterdam-21578",
+      "source": "Arbeitnow",
+      "posted": "2026-12-17",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 36,
+      "years": null,
+      "stretch": false,
+      "why": "TypeScript, WebSockets",
+      "visa": [
+        "Mentions visa sponsorship or relocation"
+      ],
+      "visa_level": "good",
+      "found": "2026-12-17T22:09:15Z",
+      "closed": false
+    }
+  ]
+}

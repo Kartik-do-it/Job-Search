@@ -1,0 +1,124 @@
+{
+  "key": "de",
+  "name": "Germany",
+  "updated": "2026-12-19T12:08:25Z",
+  "jobs": [
+    {
+      "id": "workable:8b6ebc7b-9de2-476b-930a-53dc0976a558",
+      "company": "Searoutes",
+      "title": "Product Engineer (Web)",
+      "location": "Germany / Remote",
+      "url": "https://jobs.workable.com/view/idCrdZ6UDCcsfd93ZHGWEU/remote-product-engineer-(web)-in-germany-at-searoutes",
+      "source": "Workable",
+      "posted": "2026-12-16",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 83,
+      "years": 4,
+      "stretch": true,
+      "why": "Frontend / full-stack role, React, TypeScript, Tailwind, PostgreSQL, REST APIs",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-16T17:19:28Z",
+      "closed": false
+    },
+    {
+      "id": "workable:2dd3f404-9fc2-4e23-b7d9-508e4803e1d5",
+      "company": "Titanom Group",
+      "title": "Software Engineer, Web Development (all genders)",
+      "location": "Germering, Germany",
+      "url": "https://jobs.workable.com/view/6EdYAEXwsKf9JGVfmkb69i/software-engineer%2C-web-development-(all-genders)-in-germering-at-titanom-group",
+      "source": "Workable",
+      "posted": "2026-12-15",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 64,
+      "years": null,
+      "stretch": false,
+      "why": "React, Next.js, TypeScript",
+      "visa": [
+        "Asks for German",
+        "Posting is written in German"
+      ],
+      "visa_level": "warn",
+      "found": "2026-12-16T02:27:31Z",
+      "closed": false
+    },
+    {
+      "id": "smartrecruiters:DeliveryHero:744000167901729",
+      "company": "Delivery Hero",
+      "title": "Engineer II Backend (Quick Commerce - Content)",
+      "location": "Berlin, , Germany",
+      "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000167901729-engineer-ii-backend-quick-commerce-content-",
+      "source": "Company careers",
+      "posted": "2026-12-18",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 41,
+      "years": 4,
+      "stretch": true,
+      "why": "PostgreSQL, MongoDB, Redis, AWS",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-18T22:05:58Z",
+      "closed": false
+    },
+    {
+      "id": "amazon:10631868",
+      "company": "Amazon",
+      "title": "Software Development Engineer, Amazon Linux, AWS Development Center Dresden",
+      "location": "Dresden, Saxony, DEU",
+      "url": "https://www.amazon.jobs/en/jobs/10631868/software-development-engineer-amazon-linux-aws-development-center-dresden",
+      "source": "Company careers",
+      "posted": "2026-12-17",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 37,
+      "years": null,
+      "stretch": false,
+      "why": "TypeScript, Microservices, AWS, SQL",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-17T22:09:15Z",
+      "closed": false
+    },
+    {
+      "id": "ashby:elevenlabs:5f83c6ff-bc79-4199-ba59-6abab6d69567",
+      "company": "ElevenLabs",
+      "title": "Full-Stack Engineer (Frontend Leaning) - ElevenAI",
+      "location": "United Kingdom / Dublin / Hungary / Bulgaria / Switzerland / Denmark / Sweden / Zurich / Stockholm / London / Czechia / UAE / Berlin",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/5f83c6ff-bc79-4199-ba59-6abab6d69567",
+      "source": "Company careers",
+      "posted": "2026-12-14",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 49,
+      "years": null,
+      "stretch": false,
+      "why": "Frontend / full-stack role, TypeScript, JavaScript",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-15T01:48:02Z",
+      "closed": true,
+      "closed_on": "2026-12-16"
+    }
+  ]
+}
