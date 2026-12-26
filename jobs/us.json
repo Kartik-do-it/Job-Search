@@ -1,0 +1,191 @@
+{
+  "key": "us",
+  "name": "United States",
+  "updated": "2026-12-26T13:04:36Z",
+  "jobs": [
+    {
+      "id": "workday:capitalone:R1003263",
+      "company": "Capital One",
+      "title": "Full-Stack Engineer 4 (Python, React, AWS)",
+      "location": "Cambridge, MA / McLean, VA / Richmond, VA / New York, NY",
+      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Cambridge-MA/Full-Stack-Engineer-4--Python--React--AWS-_R1003263",
+      "source": "Company careers",
+      "posted": "2026-12-23",
+      "salary": "",
+      "target": false,
+      "fintech": true,
+      "sector": "Bank",
+      "fit": 100,
+      "years": 2,
+      "stretch": false,
+      "why": "Frontend / full-stack role, React, TypeScript, Node.js, JavaScript, Microservices, Docker, Azure, AWS",
+      "visa": [
+        "Says no visa sponsorship"
+      ],
+      "visa_level": "warn",
+      "found": "2026-12-23T23:02:07Z",
+      "closed": false
+    },
+    {
+      "id": "workday:capitalone:R1007828",
+      "company": "Capital One",
+      "title": "Full-stack Engineer 4",
+      "location": "McLean, VA / New York, NY / Plano, TX",
+      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1007828-1",
+      "source": "Company careers",
+      "posted": "2026-12-22",
+      "salary": "",
+      "target": false,
+      "fintech": true,
+      "sector": "Bank",
+      "fit": 82,
+      "years": 2,
+      "stretch": false,
+      "why": "Frontend / full-stack role, TypeScript, Node.js, JavaScript, Microservices, Docker, Azure, AWS",
+      "visa": [
+        "Says no visa sponsorship"
+      ],
+      "visa_level": "warn",
+      "found": "2026-12-17T05:57:41Z",
+      "closed": false
+    },
+    {
+      "id": "workday:capitalone:R1003312",
+      "company": "Capital One",
+      "title": "Full-stack Engineer 4 (Python/AWS)",
+      "location": "Richmond, VA / McLean, VA / Cambridge, MA / New York, NY",
+      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-stack-Engineer-4--Python-AWS-_R1003312",
+      "source": "Company careers",
+      "posted": "2026-12-23",
+      "salary": "",
+      "target": false,
+      "fintech": true,
+      "sector": "Bank",
+      "fit": 82,
+      "years": 2,
+      "stretch": false,
+      "why": "Frontend / full-stack role, TypeScript, Node.js, JavaScript, Microservices, Docker, Azure, AWS",
+      "visa": [
+        "Says no visa sponsorship"
+      ],
+      "visa_level": "warn",
+      "found": "2026-12-23T23:02:07Z",
+      "closed": false
+    },
+    {
+      "id": "workday:capitalone:R1004242",
+      "company": "Capital One",
+      "title": "Full-stack Engineer 4 (Python, PySpark, AWS)",
+      "location": "New York, NY",
+      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-stack-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1004242",
+      "source": "Company careers",
+      "posted": "2026-12-23",
+      "salary": "",
+      "target": false,
+      "fintech": true,
+      "sector": "Bank",
+      "fit": 82,
+      "years": 2,
+      "stretch": false,
+      "why": "Frontend / full-stack role, TypeScript, Node.js, JavaScript, Microservices, Docker, Azure, AWS",
+      "visa": [
+        "Says no visa sponsorship"
+      ],
+      "visa_level": "warn",
+      "found": "2026-12-23T23:02:07Z",
+      "closed": false
+    },
+    {
+      "id": "greenhouse:chime:8662237002",
+      "company": "Chime",
+      "title": "Software Engineer, Membership Experience",
+      "location": "San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8662237002?gh_jid=8662237002",
+      "source": "Company careers",
+      "posted": "2026-12-22",
+      "salary": "",
+      "target": false,
+      "fintech": true,
+      "sector": "Neobank",
+      "fit": 70,
+      "years": 2,
+      "stretch": false,
+      "why": "React, TypeScript, Fintech",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-23T06:05:15Z",
+      "closed": false
+    },
+    {
+      "id": "lever:loftorbital:4be1a9f6-127b-4369-9e87-2a4631adc51d",
+      "company": "Loft Orbital",
+      "title": "Backend Engineer - Execution & Insights",
+      "location": "San Francisco, CA",
+      "url": "https://jobs.lever.co/loftorbital/4be1a9f6-127b-4369-9e87-2a4631adc51d",
+      "source": "Company careers",
+      "posted": "2026-12-21",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 42,
+      "years": 3,
+      "stretch": false,
+      "why": "PostgreSQL, GraphQL, Docker, AWS, SQL",
+      "visa": [
+        "Mentions visa sponsorship or relocation"
+      ],
+      "visa_level": "good",
+      "found": "2026-12-22T00:41:33Z",
+      "closed": false
+    },
+    {
+      "id": "workday:trimble:R57531",
+      "company": "Trimble",
+      "title": "Software Engineer",
+      "location": "US - CO, Westminster",
+      "url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Software-Engineer_R57531",
+      "source": "Company careers",
+      "posted": "2026-12-22",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 40,
+      "years": 0,
+      "stretch": false,
+      "why": "REST APIs, Microservices",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-24T06:10:02Z",
+      "closed": false
+    },
+    {
+      "id": "workday:generalmotors:JR-202620600",
+      "company": "General Motors",
+      "title": "Software Engineer",
+      "location": "Milford, Michigan, United States of America",
+      "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Milford-Michigan-United-States-of-America/Software-Engineer_JR-202620600-1",
+      "source": "Company careers",
+      "posted": "2026-12-22",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 35,
+      "years": 2,
+      "stretch": false,
+      "why": "",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-26T05:58:51Z",
+      "closed": false
+    }
+  ]
+}

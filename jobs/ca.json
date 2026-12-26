@@ -1,0 +1,146 @@
+{
+  "key": "ca",
+  "name": "Canada",
+  "updated": "2026-12-26T13:04:36Z",
+  "jobs": [
+    {
+      "id": "ashby:ema:00ec584f-a71d-42b9-98df-c8ff9d83db7f",
+      "company": "Ema",
+      "title": "Software Engineer, Full-Stack",
+      "location": "Vancouver, BC",
+      "url": "https://jobs.ashbyhq.com/ema/00ec584f-a71d-42b9-98df-c8ff9d83db7f",
+      "source": "Company careers",
+      "posted": "2026-12-24",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 80,
+      "years": 4,
+      "stretch": true,
+      "why": "Frontend / full-stack role, React, Node.js, JavaScript, REST APIs",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-24T13:55:39Z",
+      "closed": false
+    },
+    {
+      "id": "greenhouse:toast:8395672",
+      "company": "Toast",
+      "title": "Software Engineer II, Backend",
+      "location": "Remote - Canada",
+      "url": "https://careers.toasttab.com/jobs?gh_jid=8395672",
+      "source": "Company careers",
+      "posted": "2026-12-24",
+      "salary": "",
+      "target": false,
+      "fintech": true,
+      "sector": "Remittance",
+      "fit": 78,
+      "years": 2,
+      "stretch": false,
+      "why": "React, Tailwind, PostgreSQL, GraphQL, REST APIs, Microservices, AWS, Fintech, Payments",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-24T22:57:54Z",
+      "closed": false
+    },
+    {
+      "id": "amazon:10635435",
+      "company": "Amazon",
+      "title": "Software Development Engineer, Central Reliability and Response Engineering (CRRE)",
+      "location": "Toronto, Ontario, CAN",
+      "url": "https://www.amazon.jobs/en/jobs/10635435/software-development-engineer-central-reliability-and-response-engineering-crre",
+      "source": "Company careers",
+      "posted": "2026-12-22",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 38,
+      "years": 2,
+      "stretch": false,
+      "why": "AWS, Payments",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-22T23:10:25Z",
+      "closed": false
+    },
+    {
+      "id": "amazon:10627200",
+      "company": "Amazon",
+      "title": "Software Development Engineer, AWS Resilience Incident Prevention",
+      "location": "Vancouver, British Columbia, CAN",
+      "url": "https://www.amazon.jobs/en/jobs/10627200/software-development-engineer-aws-resilience-incident-prevention",
+      "source": "Company careers",
+      "posted": "2026-12-23",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 38,
+      "years": 2,
+      "stretch": false,
+      "why": "AWS, Payments",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-23T06:05:15Z",
+      "closed": false
+    },
+    {
+      "id": "amazon:10617316",
+      "company": "Amazon",
+      "title": "Software Development Engineer II, AWS Identity - IAM Identity Center",
+      "location": "Toronto, Ontario, CAN",
+      "url": "https://www.amazon.jobs/en/jobs/10617316/software-development-engineer-ii-aws-identity-iam-identity-center",
+      "source": "Company careers",
+      "posted": "2026-12-23",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 38,
+      "years": 2,
+      "stretch": false,
+      "why": "AWS, Payments",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-23T23:02:07Z",
+      "closed": false
+    },
+    {
+      "id": "greenhouse:affirm:8234910003",
+      "company": "Affirm",
+      "title": "Software Engineer I",
+      "location": "Remote Canada",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8234910003",
+      "source": "Company careers",
+      "posted": "2026-12-22",
+      "salary": "",
+      "target": false,
+      "fintech": true,
+      "sector": "BNPL",
+      "fit": 40,
+      "years": null,
+      "stretch": false,
+      "why": "React",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-22T14:02:42Z",
+      "closed": true,
+      "closed_on": "2026-12-23"
+    }
+  ]
+}

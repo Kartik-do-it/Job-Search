@@ -1,0 +1,30 @@
+{
+  "key": "ie",
+  "name": "Ireland",
+  "updated": "2026-12-26T13:04:36Z",
+  "jobs": [
+    {
+      "id": "greenhouse:stripe:8318745",
+      "company": "Stripe",
+      "title": "Backend Engineer, Datalake",
+      "location": "Dublin",
+      "url": "https://stripe.com/jobs/search?gh_jid=8318745",
+      "source": "Company careers",
+      "posted": "2026-12-21",
+      "salary": "",
+      "target": true,
+      "fintech": true,
+      "sector": "Payments",
+      "fit": 37,
+      "years": 2,
+      "stretch": false,
+      "why": "Payments",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-21T15:23:00Z",
+      "closed": false
+    }
+  ]
+}
