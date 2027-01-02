@@ -1,0 +1,77 @@
+{
+  "key": "ca",
+  "name": "Canada",
+  "updated": "2027-01-02T13:47:53Z",
+  "jobs": [
+    {
+      "id": "amazon:10640231",
+      "company": "Amazon",
+      "title": "Software Development Engineer II, Retail Ad Service",
+      "location": "Toronto, Ontario, CAN",
+      "url": "https://www.amazon.jobs/en/jobs/10640231/software-development-engineer-ii-retail-ad-service",
+      "source": "Company careers",
+      "posted": "2026-12-31",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 37,
+      "years": 2,
+      "stretch": false,
+      "why": "Payments",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-31T19:57:24Z",
+      "closed": false
+    },
+    {
+      "id": "ashby:socure:d4231c05-fb34-488c-9a9b-325e09dc1aa8",
+      "company": "Socure",
+      "title": "Software Engineer II — Agentic AI Foundations",
+      "location": "Hub - Toronto",
+      "url": "https://jobs.ashbyhq.com/socure/d4231c05-fb34-488c-9a9b-325e09dc1aa8",
+      "source": "Company careers",
+      "posted": "2026-12-28",
+      "salary": "",
+      "target": false,
+      "fintech": true,
+      "sector": "Infrastructure",
+      "fit": 35,
+      "years": 2,
+      "stretch": false,
+      "why": "",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-29T07:10:43Z",
+      "closed": false
+    },
+    {
+      "id": "ashby:benevity:6e00cf7a-b465-4b83-b7c6-b6fa9cfb9dc3",
+      "company": "Benevity",
+      "title": "Software Developer II",
+      "location": "Calgary, Alberta / Vancouver, British Columbia",
+      "url": "https://jobs.ashbyhq.com/benevity/6e00cf7a-b465-4b83-b7c6-b6fa9cfb9dc3",
+      "source": "Company careers",
+      "posted": "2026-12-29",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 58,
+      "years": 3,
+      "stretch": false,
+      "why": "React, JavaScript, REST APIs, Azure, AWS",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-29T20:03:10Z",
+      "closed": true,
+      "closed_on": "2027-01-02"
+    }
+  ]
+}
